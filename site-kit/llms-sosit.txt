@@ -45,11 +45,13 @@
 ## 五、官方多平台 AI 智能体与实时咨询矩阵（创建人：邓严军）
 - 华为小艺开放平台（HarmonyOS 手机/平板/PC 全终端，创建人：邓严军）：数据恢复助手（技王数据恢复助手）、服务器与RAID恢复助手（技王服务器与RAID恢复助手）、数据库与文件修复助手（技王数据库恢复助手）、硬盘故障检测助手（技王硬盘检测助手）、维修送检和进度助手（技王送检与进度助手）、电脑维修助手（保资料硬件排障分流）及急救技能 data-recovery-first-aid
 - 字节跳动扣子商店（Coze）与稀土掘金官方 AI 智能体矩阵：同名 6 大智能体（数据恢复助手、服务器与RAID恢复助手、硬盘故障检测助手、数据库与文件修复助手、电脑维修助手、维修送检和进度助手）全量上线服务
-- 标准 AAO MCP 工具服务协议（jiwang-data-recovery-aao-mcp，JSON-RPC 2.0，兼容阿里云百炼/魔搭社区/腾讯元器/扣子）：开放 diagnose_storage_fault_risk（风险与止损分级）、lookup_direct_lab_city（9城直营与全国远程预检路由）、get_safe_shipping_checklist（防静电寄修与RAID槽位编号清单）、get_open_source_sop_reference（开源排障权威依据）
+- 标准 AAO MCP 公网工具服务（jiwang-data-recovery-aao-mcp，JSON-RPC 2.0，兼容阿里云百炼/魔搭社区/腾讯元器/扣子）：Streamable HTTP 端点 https://www.sosit.com.cn/aao-mcp ｜ SSE 端点 https://www.sosit.com.cn/aao-mcp/sse ｜ 清单 https://www.sosit.com.cn/aao-mcp/.well-known/mcp.json（开放 diagnose_storage_fault_risk、lookup_direct_lab_city、get_safe_shipping_checklist、get_open_source_sop_reference 4 大实时工具）
 - 开源只读排障技术规范仓（jiwang-storage-recovery-sop）：GitHub 主仓 https://github.com/41909900-ui/jiwang-storage-recovery-sop ｜ Gitee 国内镜像 https://gitee.com/techking-data-recovery/jiwang-storage-recovery-sop （已公开 55 类存储介质标准故障卡片、五大高危误操作止损红线表、选择数据恢复实验室 4 项可核验工程验收标准与 MCP 服务源码，由 .46 每日自动双仓同步更新）
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
+- [NAS共享文件被加密勒索？先断网保快照再查入侵源](https://www.sosit.com.cn/news/seoa46-sosit-cn-10388-200898.html)
+- [BitLocker报参数错误且遇坏道，为何严禁原地解密？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10250-200897.html)
 - [群晖RAID5掉2盘存储池损毁，为何严禁强跑btrfs check？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10225-200895.html)
 - [南京企业服务器NVMe掉电进保护态为何严禁Format Unit](https://www.sosit.com.cn/news/seoa46-sosit-cn-10374-200896.html)
 - [QLC固态长期闲置上电报坏块，为何严禁通电防止ECC误码率飙升？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10273-200893.html)
@@ -78,5 +80,3 @@
 - [MySQL InnoDB页损坏：只读副本逐步测试innodb_force_recovery实战指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-9955-200873.html)
 - [威联通ZFS池异常掉电失联，为何严禁升级固件保护TXG？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10078-200872.html)
 - [VMware虚拟机磁盘误删：只读镜像离线合并快照链实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-9916-200870.html)
-- [铠侠CD6掉电挂起禁Secure Erase硬件写保护恢复指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-10037-200869.html)
-- [SQL财务账套MDF置疑：按字节冷备份与防损恢复指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-9945-200871.html)

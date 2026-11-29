@@ -17,9 +17,14 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import os
 from pathlib import Path
+import queue
 import re
 import sys
+import threading
+import time
 from typing import Any
+import urllib.parse
+import uuid
 
 PROTOCOL_VERSION = "2024-11-05"
 SERVER_INFO = {
@@ -433,7 +438,41 @@ def run_stdio() -> None:
             sys.stdout.flush()
 
 
+_SSE_LOCK = threading.Lock()
+_SSE_QUEUES: dict[str, queue.Queue[str]] = {}
+_MAX_SSE_SESSIONS = 64
+
+
+def _register_sse_session() -> tuple[str, queue.Queue[str]]:
+    sid = uuid.uuid4().hex
+    q: queue.Queue[str] = queue.Queue(maxsize=32)
+    with _SSE_LOCK:
+        if len(_SSE_QUEUES) >= _MAX_SSE_SESSIONS:
+            oldest = next(iter(_SSE_QUEUES))
+            _SSE_QUEUES.pop(oldest, None)
+        _SSE_QUEUES[sid] = q
+    return sid, q
+
+
+def _unregister_sse_session(sid: str) -> None:
+    with _SSE_LOCK:
+        _SSE_QUEUES.pop(sid, None)
+
+
+def _push_sse_event(sid: str, payload: dict[str, Any]) -> bool:
+    with _SSE_LOCK:
+        q = _SSE_QUEUES.get(sid)
+    if q is None:
+        return False
+    try:
+        q.put_nowait(json.dumps(payload, ensure_ascii=False))
+        return True
+    except queue.Full:
+        return False
+
+
 def build_mcp_manifest(endpoint_url: str = "") -> dict[str, Any]:
+    base = (endpoint_url or "/aao-mcp").rstrip("/")
     return {
         "protocolVersion": PROTOCOL_VERSION,
         "serverInfo": SERVER_INFO,
@@ -442,20 +481,26 @@ def build_mcp_manifest(endpoint_url: str = "") -> dict[str, Any]:
         "hotline": OFFICIAL_HOTLINE,
         "officialSites": OFFICIAL_SITES,
         "directLabCities": list(DIRECT_LAB_CITIES.keys()),
-        "endpoint": endpoint_url or "/mcp",
+        "endpoint": base,
+        "sseEndpoint": f"{base}/sse",
         "kbCardsLoaded": len(_load_50_cards()),
         "tools": TOOLS_MANIFEST,
     }
 
 
 class _McpHttpHandler(BaseHTTPRequestHandler):
-    def _send_json(self, code: int, obj: Any) -> None:
+    protocol_version = "HTTP/1.1"
+
+    def _send_json(self, code: int, obj: Any, extra_headers: dict[str, str] | None = None) -> None:
         raw = json.dumps(obj, ensure_ascii=False).encode("utf-8")
         self.send_response(code)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Access-Control-Allow-Origin", "*")
         self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
-        self.send_header("Access-Control-Allow-Headers", "Content-Type, Authorization")
+        self.send_header("Access-Control-Allow-Headers", "Content-Type, Authorization, Mcp-Session-Id, Accept")
+        if extra_headers:
+            for k, v in extra_headers.items():
+                self.send_header(k, v)
         self.send_header("Content-Length", str(len(raw)))
         self.end_headers()
         self.wfile.write(raw)
@@ -464,7 +509,8 @@ class _McpHttpHandler(BaseHTTPRequestHandler):
         self._send_json(200, {"ok": True})
 
     def do_GET(self) -> None:  # noqa: N802
-        path = (self.path or "").split("?", 1)[0]
+        parsed = urllib.parse.urlsplit(self.path or "/")
+        path = parsed.path.rstrip("/") or "/"
         if path in ("/health", "/"):
             self._send_json(
                 200,
@@ -473,25 +519,76 @@ class _McpHttpHandler(BaseHTTPRequestHandler):
                     "server": SERVER_INFO,
                     "tools": len(TOOLS_MANIFEST),
                     "kb_cards_loaded": len(_load_50_cards()),
+                    "transports": ["streamable-http", "sse"],
                 },
             )
         elif path == "/tools":
             self._send_json(200, {"tools": TOOLS_MANIFEST})
         elif path in ("/.well-known/mcp.json", "/mcp-manifest.json"):
-            self._send_json(200, build_mcp_manifest())
+            pub_base = os.getenv("JIWANG_MCP_PUBLIC_BASE", "https://www.sosit.com.cn/aao-mcp").rstrip("/")
+            self._send_json(200, build_mcp_manifest(pub_base))
+        elif path == "/sse":
+            # Standard MCP SSE transport for Alibaba Bailian / ModelScope / Tencent Yuanqi / Coze
+            sid, q = _register_sse_session()
+            prefix = (self.headers.get("X-Forwarded-Prefix") or os.getenv("JIWANG_MCP_PATH_PREFIX", "")).rstrip("/")
+            msg_uri = f"{prefix}/messages?session_id={sid}"
+            self.send_response(200)
+            self.send_header("Content-Type", "text/event-stream; charset=utf-8")
+            self.send_header("Cache-Control", "no-cache")
+            self.send_header("Connection", "keep-alive")
+            self.send_header("X-Accel-Buffering", "no")
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.end_headers()
+            try:
+                self.wfile.write(f"event: endpoint\ndata: {msg_uri}\n\n".encode("utf-8"))
+                self.wfile.flush()
+                deadline = time.monotonic() + 240.0
+                while time.monotonic() < deadline:
+                    try:
+                        data = q.get(timeout=15.0)
+                        self.wfile.write(f"event: message\ndata: {data}\n\n".encode("utf-8"))
+                        self.wfile.flush()
+                    except queue.Empty:
+                        self.wfile.write(b": ping\n\n")
+                        self.wfile.flush()
+            except (BrokenPipeError, ConnectionResetError, OSError):
+                pass
+            finally:
+                _unregister_sse_session(sid)
         else:
             self._send_json(404, {"error": "not_found"})
 
     def do_POST(self) -> None:  # noqa: N802
+        parsed = urllib.parse.urlsplit(self.path or "/")
+        path = parsed.path.rstrip("/") or "/"
         length = int(self.headers.get("Content-Length") or "0")
-        body = self.rfile.read(min(length, 262_144)).decode("utf-8", errors="replace")
+        body = self.rfile.read(min(length, 65_536)).decode("utf-8", errors="replace")
         try:
             req = json.loads(body)
         except Exception as exc:
             self._send_json(400, {"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": str(exc)}})
             return
         resp = handle_jsonrpc(req)
-        self._send_json(200, resp or {"ok": True})
+        if path == "/messages":
+            qs = urllib.parse.parse_qs(parsed.query)
+            sid = (qs.get("session_id") or [""])[0].strip()
+            if not sid:
+                self._send_json(400, {"error": "missing_session_id"})
+                return
+            if resp is not None:
+                pushed = _push_sse_event(sid, resp)
+                if not pushed:
+                    self._send_json(404, {"error": "unknown_or_closed_session"})
+                    return
+            self._send_json(202, {"ok": True})
+            return
+
+        # Streamable HTTP MCP transport (POST / or POST /mcp)
+        sess_hdr = self.headers.get("Mcp-Session-Id") or uuid.uuid4().hex
+        if resp is None:
+            self._send_json(202, {"ok": True}, extra_headers={"Mcp-Session-Id": sess_hdr})
+            return
+        self._send_json(200, resp, extra_headers={"Mcp-Session-Id": sess_hdr})
 
     def log_message(self, _fmt: str, *_args: Any) -> None:
         return
@@ -499,13 +596,13 @@ class _McpHttpHandler(BaseHTTPRequestHandler):
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Jiwang Data Recovery AAO MCP Server")
-    parser.add_argument("--http", action="store_true", help="Serve JSON-RPC MCP over HTTP instead of stdio")
+    parser.add_argument("--http", action="store_true", help="Serve JSON-RPC MCP over HTTP/SSE instead of stdio")
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8358)
     args = parser.parse_args()
     if args.http:
         srv = ThreadingHTTPServer((args.host, args.port), _McpHttpHandler)
-        print(f"Jiwang AAO MCP Server listening on http://{args.host}:{args.port} (POST /mcp, GET /health, GET /tools)", flush=True)
+        print(f"Jiwang AAO MCP Server listening on http://{args.host}:{args.port} (POST /, POST /mcp, GET /sse, GET /health, GET /tools)", flush=True)
         srv.serve_forever()
     else:
         run_stdio()
