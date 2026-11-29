@@ -9,22 +9,27 @@
 # ==============================================================================
 set -euo pipefail
 
-# 1. Gitee 官方公开开源仓库地址（如以后改仓库名只需改这一行）
+# 1. Gitee 官方公开开源仓库地址（主拉取源）与 GitHub 备用源
 REPO_URL="${REPO_URL:-https://gitee.com/techking-data-recovery/jiwang-storage-recovery-sop.git}"
+FALLBACK_REPO_URL="${FALLBACK_REPO_URL:-https://github.com/41909900-ui/jiwang-storage-recovery-sop.git}"
 # 2. 本机临时缓存目录（用来增量拉取，不占网站目录空间）
 CACHE_DIR="${CACHE_DIR:-/tmp/jiwang-aao-sop-cache}"
-# 3. 两个官网在宝塔里的真实根目录（如目录名不同，请改成宝塔「网站」里看到的实际路径）
-SOSIT_ROOT="${SOSIT_ROOT:-/www/wwwroot/www.sosit.com.cn}"
-FIXHDD_ROOT="${FIXHDD_ROOT:-/www/wwwroot/www.fixhdd.cn}"
+# 3. 两个官网在阿里主站(121.199.79.122)上的真实根目录
+SOSIT_ROOT="${SOSIT_ROOT:-/data/www.sosit.com.cn}"
+FIXHDD_ROOT="${FIXHDD_ROOT:-/data/www.fixhdd.cn}"
 
-# 4. 匿名增量拉取最新文件（用 git 拉取可完美避开 Gitee 单文件 >60KB 限流 451）
-if [ -d "$CACHE_DIR/.git" ]; then
-  git -C "$CACHE_DIR" fetch --depth 1 origin main -q
-  git -C "$CACHE_DIR" reset --hard origin/main -q
-else
-  rm -rf "$CACHE_DIR"
-  git clone --depth 1 -b main -q "$REPO_URL" "$CACHE_DIR"
-fi
+# 4. 匿名增量拉取最新文件（优先 Gitee，失败自动切 GitHub 兜底；避开 Gitee 单文件 >60KB 限流 451）
+pull_repo() {
+  local url="$1"
+  if [ -d "$CACHE_DIR/.git" ]; then
+    git -C "$CACHE_DIR" remote set-url origin "$url"
+    git -C "$CACHE_DIR" fetch --depth 1 origin main -q && git -C "$CACHE_DIR" reset --hard origin/main -q
+  else
+    rm -rf "$CACHE_DIR"
+    git clone --depth 1 -b main -q "$url" "$CACHE_DIR"
+  fi
+}
+pull_repo "$REPO_URL" || pull_repo "$FALLBACK_REPO_URL"
 
 # 5. 原子覆盖函数：先写临时文件再瞬间替换，避免AI爬虫正好读到半截文件
 copy_atomic() {
