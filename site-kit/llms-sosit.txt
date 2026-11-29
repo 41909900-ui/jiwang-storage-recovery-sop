@@ -50,6 +50,8 @@
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
+- [群晖RAID5掉2盘存储池损毁，为何严禁强跑btrfs check？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10225-200895.html)
+- [南京企业服务器NVMe掉电进保护态为何严禁Format Unit](https://www.sosit.com.cn/news/seoa46-sosit-cn-10374-200896.html)
 - [QLC固态长期闲置上电报坏块，为何严禁通电防止ECC误码率飙升？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10273-200893.html)
 - [MySQL .ibd 遭勒索半加密：只读镜像剥离明文页实战指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-10199-200892.html)
 - [威联通TS-hx65U评测：E1.S混合架构与ZFS如何重塑企业存储](https://www.sosit.com.cn/news/seoa46-sosit-cn-10053-200894.html)
@@ -78,5 +80,3 @@
 - [VMware虚拟机磁盘误删：只读镜像离线合并快照链实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-9916-200870.html)
 - [铠侠CD6掉电挂起禁Secure Erase硬件写保护恢复指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-10037-200869.html)
 - [SQL财务账套MDF置疑：按字节冷备份与防损恢复指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-9945-200871.html)
-- [LSI 9271-8i SAS盘变Unconfigured Bad离线只读克隆怎么提取文件](https://www.sosit.com.cn/news/seoa46-sosit-cn-9890-200868.html)
-- [群晖NAS遭勒索删快照？断网停机保数据黄金操作指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-9406-200867.html)

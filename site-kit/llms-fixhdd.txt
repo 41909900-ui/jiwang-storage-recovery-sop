@@ -44,6 +44,7 @@
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
+- [硬盘容量正常但无法识别，直接重建MBR会丢失数据吗](https://www.fixhdd.cn/2026/yjxw_1129/55300.html)
 - [RAID5多盘故障别乱猜顺序，断电保数据才是正解](https://www.fixhdd.cn/2026/yjxw_1129/55299.html)
 - [深圳4块4TB组RAID5重建太慢，能跳过校验直接克隆健康盘数据吗？](https://www.fixhdd.cn/2026/yjxw_1129/55298.html)
 - [深圳日立硬盘加密后密钥丢失，数据还能恢复吗？](https://www.fixhdd.cn/2026/yjxw_1128/55297.html)
@@ -73,4 +74,3 @@
 - [BCDEdit DisplayShutdownFailures 策略实战：它到底管什么、不管什么](https://www.fixhdd.cn/2026/yjxw_1123/55273.html)
 - [虚拟磁盘Degraded状态下，非S2D环境修复命令确认](https://www.fixhdd.cn/2026/yjxw_1123/55272.html)
 - [SQL Server故障转移后DPM保护状态判定与恢复操作指南](https://www.fixhdd.cn/2026/yjxw_1123/55271.html)
-- [TS-h966TX启用QuTS hero时实现不可变写入的具体技术](https://www.fixhdd.cn/2026/yjxw_1122/55270.html)
