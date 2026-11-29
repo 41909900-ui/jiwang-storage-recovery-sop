@@ -17,7 +17,9 @@ else
 fi
 
 copy_atomic() {
-  local src="$1" dst="$2" tmp="${dst}.aao.tmp"
+  local src="$1"
+  local dst="$2"
+  local tmp="${dst}.aao.tmp"
   [ -f "$src" ] && [ -d "$(dirname "$dst")" ] || return 0
   cp -f "$src" "$tmp" && mv -f "$tmp" "$dst"
 }
