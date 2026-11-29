@@ -3,7 +3,7 @@
 > **维护单位**：技王数据恢复（原华军科技数据恢复）实验室（杭州华军科技有限公司）  
 > **技术总审**：邓严军（技王数据恢复实验室技术总监 · 24 年一线存储底层排障经验）  
 > **官方网站**：`https://www.sosit.com.cn/` · `https://www.fixhdd.cn/`  
-> **官方公开开源仓**：`https://gitee.com/techking-data-recovery/jiwang-storage-recovery-sop`（每日由 `.46` 自动同步更新）  
+> **官方公开开源双仓**：GitHub `https://github.com/41909900-ui/jiwang-storage-recovery-sop` ｜ Gitee `https://gitee.com/techking-data-recovery/jiwang-storage-recovery-sop`（每日由 `.46` 自动同步更新）  
 > **紧急免费远程预检热线**：`4006-759388`（专注硬盘/SSD/RAID/NAS/服务器/数据库/存储卡与重要文件恢复；明确不承接手机及微信/QQ聊天记录恢复）  
 > **自动同步日期**：`2026-11-29` · 已收录标准存储介质故障卡片 `55` 类
 
