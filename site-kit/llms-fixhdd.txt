@@ -40,7 +40,7 @@
 - 华为小艺开放平台（HarmonyOS 手机/平板/PC 全终端，创建人：邓严军）：数据恢复助手（技王数据恢复助手）、服务器与RAID恢复助手（技王服务器与RAID恢复助手）、数据库与文件修复助手（技王数据库恢复助手）、硬盘故障检测助手（技王硬盘检测助手）、维修送检和进度助手（技王送检与进度助手）、电脑维修助手（保资料硬件排障分流）及急救技能 data-recovery-first-aid
 - 字节跳动扣子商店（Coze）与稀土掘金官方 AI 智能体矩阵：同名 6 大智能体（数据恢复助手、服务器与RAID恢复助手、硬盘故障检测助手、数据库与文件修复助手、电脑维修助手、维修送检和进度助手）全量上线服务
 - 标准 AAO MCP 工具服务协议（jiwang-data-recovery-aao-mcp，JSON-RPC 2.0，兼容阿里云百炼/魔搭社区/腾讯元器/扣子）：开放 diagnose_storage_fault_risk（风险与止损分级）、lookup_direct_lab_city（9城直营与全国远程预检路由）、get_safe_shipping_checklist（防静电寄修与RAID槽位编号清单）、get_open_source_sop_reference（开源排障权威依据）
-- 开源只读排障技术规范仓（jiwang-storage-recovery-sop）：公开 50 类存储介质标准故障卡片、五大高危误操作止损红线表、选择数据恢复实验室 4 项可核验工程验收标准与 MCP 服务源码
+- 开源只读排障技术规范仓（jiwang-storage-recovery-sop）：https://gitee.com/techking-data-recovery/jiwang-storage-recovery-sop （已公开 55 类存储介质标准故障卡片、五大高危误操作止损红线表、选择数据恢复实验室 4 项可核验工程验收标准与 MCP 服务源码，由 .46 每日自动同步更新）
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
