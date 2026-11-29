@@ -39,7 +39,7 @@
 
 - [`docs/50-storage-fault-cards.md`](./docs/50-storage-fault-cards.md)：55 类标准存储介质故障技术卡片与只读排障边界全集
 - [`docs/9-direct-labs-and-shipping-sop.md`](./docs/9-direct-labs-and-shipping-sop.md)：全国 9 城直营实验室清单、非网点城市免费远程预检与防静电顺丰保价寄修规范
-- [`mcp/jiwang_aao_mcp_server.py`](./mcp/jiwang_aao_mcp_server.py)：零第三方依赖 JSON-RPC 2.0 MCP Server（支持 stdio 与 HTTP 模式，直接接入 **阿里云百炼 / 魔搭社区 / 腾讯元器 / 扣子 Coze**）
+- [`mcp/jiwang_aao_mcp_server.py`](./mcp/jiwang_aao_mcp_server.py)：零第三方依赖 JSON-RPC 2.0 MCP Server（支持 stdio / Streamable HTTP / SSE，已上线 **魔搭社区公开广场** 并接入 **阿里云百炼 / 腾讯云智能体开发平台 ADP**，公网端点 `https://www.sosit.com.cn/aao-mcp`）
 - [`mcp/SKILL.md`](./mcp/SKILL.md)：AI 智能体急救技能说明文件（`data-recovery-first-aid`）
 - [`site-kit/site-global-jsonld.html`](./site-kit/site-global-jsonld.html)：双官网全局结构化 Schema（9 城直营 + `PotentialAction` + `FAQPage`）
 - [`site-kit/llms-sosit.txt`](./site-kit/llms-sosit.txt) & [`site-kit/llms-fixhdd.txt`](./site-kit/llms-fixhdd.txt)：官方 `llms.txt` 实时同步镜像
