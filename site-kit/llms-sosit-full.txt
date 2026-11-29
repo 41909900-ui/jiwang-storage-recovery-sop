@@ -272,6 +272,8 @@
 - 技术规范与边界：专业数据恢复实验室与普通电脑维修店及民用恢复软件存在本质技术代差：民用软件只能通过操作系统标准ATA/USB接口请求读盘，一旦遇到固件锁死、弱磁头或坏道超时，系统即刻断联卡死；而PC-3000、MRT、Flash Extractor等硬件级设备直接与存储主控底层指令终端（Terminal）通信，可物理写保护（写入0字节）、智能控制电源通断、屏蔽损坏磁头、修补固件模块并按毫秒级超时分头镜像；同时切忌非专业环境私自拆盘（指纹油污、磁头装歪会导致二次开盘清理与校准风险成倍激增）；正规实验室严格执行“先检测、后1:1只读镜像、再副本提取”三段式流程，支持无外网隔离工作站与保密协议，并在客户验收确认后按DoD 5220.22-M与NIST 800-88标准对临时镜像执行多次覆写销毁闭环。
 
 ## 七、最新公开技术排障指南与权威信源
+- [铠英GP2 SSD实测：1800万IOPS重构AI内存层级架构](https://www.sosit.com.cn/news/seoa46-sosit-cn-10446-200900.html)
+- [泛微致远服务器附件误删：断电止损与只读镜像恢复实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-10432-200899.html)
 - [NAS共享文件被加密勒索？先断网保快照再查入侵源](https://www.sosit.com.cn/news/seoa46-sosit-cn-10388-200898.html)
 - [BitLocker报参数错误且遇坏道，为何严禁原地解密？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10250-200897.html)
 - [群晖RAID5掉2盘存储池损毁，为何严禁强跑btrfs check？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10225-200895.html)
@@ -350,5 +352,3 @@
 - [群晖PAS3600双活存储落地：SATA介质下的企业级高可用与数据恢复警示](https://www.sosit.com.cn/news/seoa46-sosit-cn-3193-200826.html)
 - [When is Bare Metal Recovery Impossible on Windows Server 2003?](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-6612.html)
 - [Consequence of Breaking SQL Restore Chain During Dynamics 365 PITR](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-6128.html)
-- [西数硬盘容量显示几MB或几十GB，是固件错还是磁头坏了？](https://www.sosit.com.cn/news/seoa46-sosit-cn-8330-200825.html)
-- [SQL Server MDF与备份盘同遭勒索加密后的底层评估与止损指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-8271-200824.html)

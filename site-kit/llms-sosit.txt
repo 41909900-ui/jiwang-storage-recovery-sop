@@ -50,6 +50,8 @@
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
+- [铠英GP2 SSD实测：1800万IOPS重构AI内存层级架构](https://www.sosit.com.cn/news/seoa46-sosit-cn-10446-200900.html)
+- [泛微致远服务器附件误删：断电止损与只读镜像恢复实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-10432-200899.html)
 - [NAS共享文件被加密勒索？先断网保快照再查入侵源](https://www.sosit.com.cn/news/seoa46-sosit-cn-10388-200898.html)
 - [BitLocker报参数错误且遇坏道，为何严禁原地解密？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10250-200897.html)
 - [群晖RAID5掉2盘存储池损毁，为何严禁强跑btrfs check？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10225-200895.html)
@@ -78,5 +80,3 @@
 - [联芸MAP1202固态断电变MN-5236为何严禁量产开卡？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10094-200875.html)
 - [MySQL无法启动时如何从.ibd文件提取SDI JSON重建表结构](https://www.sosit.com.cn/news/seoa46-sosit-cn-9956-200874.html)
 - [MySQL InnoDB页损坏：只读副本逐步测试innodb_force_recovery实战指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-9955-200873.html)
-- [威联通ZFS池异常掉电失联，为何严禁升级固件保护TXG？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10078-200872.html)
-- [VMware虚拟机磁盘误删：只读镜像离线合并快照链实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-9916-200870.html)
