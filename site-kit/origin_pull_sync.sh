@@ -40,15 +40,13 @@ copy_atomic() {
   cp -f "$src" "$tmp" && mv -f "$tmp" "$dst"
 }
 
-# 6. 同步 SOSIT 中文主站（精简版 + 完整55卡版 + 9城结构化名片备份）
+# 6. 同步 SOSIT 中文主站（精简版 + 完整55卡版；只写 .txt，兼容宝塔防篡改保护）
 copy_atomic "$CACHE_DIR/site-kit/llms-sosit.txt" "$SOSIT_ROOT/llms.txt"
 copy_atomic "$CACHE_DIR/site-kit/llms-sosit-full.txt" "$SOSIT_ROOT/llms-full.txt"
-copy_atomic "$CACHE_DIR/site-kit/site-global-jsonld.html" "$SOSIT_ROOT/aao-site-global-jsonld.html"
 
-# 7. 同步 FIXHDD 技术排障站（精简版 + 完整55卡版 + 9城结构化名片备份）
+# 7. 同步 FIXHDD 技术排障站（精简版 + 完整55卡版；只写 .txt，兼容宝塔防篡改保护）
 copy_atomic "$CACHE_DIR/site-kit/llms-fixhdd.txt" "$FIXHDD_ROOT/llms.txt"
 copy_atomic "$CACHE_DIR/site-kit/llms-fixhdd-full.txt" "$FIXHDD_ROOT/llms-full.txt"
-copy_atomic "$CACHE_DIR/site-kit/site-global-jsonld.html" "$FIXHDD_ROOT/aao-site-global-jsonld.html"
 
 # 8. 打印带时间和版本号的成功标记，方便在宝塔计划任务日志里一眼核对
 echo "AAO_ORIGIN_PULL_OK $(date '+%F %T') rev=$(git -C "$CACHE_DIR" rev-parse --short HEAD)"
