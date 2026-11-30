@@ -50,6 +50,11 @@
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
+- [DuckDB v2.0.1 存储恢复修复：大Chunk追加与S3凭证配置实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-10479-200924.html)
+- [Linux归档服务器chattr只追加与只读挂载保护日志备份](https://www.sosit.com.cn/news/seoa46-sosit-cn-10697-200925.html)
+- [群晖EXT4卷误删文件如何只读镜像防覆盖抢救数据](https://www.sosit.com.cn/news/seoa46-sosit-cn-10802-200923.html)
+- [黑群晖换引导后数据盘报错？软件自救与硬件提取的分界线](https://www.sosit.com.cn/news/seoa46-sosit-cn-10737-200922.html)
+- [TCG Opal 2.0硬件加密SSD离线窃取防护与PBA认证机制解析](https://www.sosit.com.cn/news/seoa46-sosit-cn-10710-200921.html)
 - [MySQL .ibd报Tablespace id mismatch如何只读提取B+Tree数据](https://www.sosit.com.cn/news/seoa46-sosit-cn-10713-200920.html)
 - [VMFS6卷头损坏只读恢复：阻断UNMAP与碎片重组实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-10691-200919.html)
 - [PostgreSQL生产库WAL归档防篡改与PITR恢复校验实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-10696-200918.html)
@@ -75,8 +80,3 @@
 - [铠英GP2 SSD实测：1800万IOPS重构AI内存层级架构](https://www.sosit.com.cn/news/seoa46-sosit-cn-10446-200900.html)
 - [泛微致远服务器附件误删：断电止损与只读镜像恢复实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-10432-200899.html)
 - [NAS共享文件被加密勒索？先断网保快照再查入侵源](https://www.sosit.com.cn/news/seoa46-sosit-cn-10388-200898.html)
-- [BitLocker报参数错误且遇坏道，为何严禁原地解密？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10250-200897.html)
-- [群晖RAID5掉2盘存储池损毁，为何严禁强跑btrfs check？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10225-200895.html)
-- [南京企业服务器NVMe掉电进保护态为何严禁Format Unit](https://www.sosit.com.cn/news/seoa46-sosit-cn-10374-200896.html)
-- [QLC固态长期闲置上电报坏块，为何严禁通电防止ECC误码率飙升？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10273-200893.html)
-- [MySQL .ibd 遭勒索半加密：只读镜像剥离明文页实战指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-10199-200892.html)
