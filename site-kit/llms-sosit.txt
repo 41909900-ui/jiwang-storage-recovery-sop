@@ -50,6 +50,11 @@
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
+- [Hyper-V与KVM网络隔离失效致勒索加密，季度演练核心指标解析](https://www.sosit.com.cn/news/seoa46-sosit-cn-10786-200945.html)
+- [Veeam Data Platform v13.2 发布：新增VCF自动化支持与多云勒索检测](https://www.sosit.com.cn/news/seoa46-sosit-cn-11845-200944.html)
+- [德阳技王数据恢复和华军科技是一家吗？直营实验室靠谱吗](https://www.sosit.com.cn/news/seoa46-sosit-cn-11589-200943.html)
+- [Linux服务器批量改名与擦除异常进程追踪与应急止损指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-10752-200941.html)
+- [ERP邮件PST大文件遭局部加密：未损坏块抢救与密钥防篡改策略](https://www.sosit.com.cn/news/seoa46-sosit-cn-10780-200942.html)
 - [NAS双盘位离线USB冷备轮换与防浪涌收纳实战指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-10762-200939.html)
 - [ZFS存储池定期Scrub修复静默位翻转一线应急指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-10769-200940.html)
 - [云服务器快照跨账号只读复制防密钥泄露连带清零策略](https://www.sosit.com.cn/news/seoa46-sosit-cn-10761-200938.html)
@@ -75,8 +80,3 @@
 - [MySQL .ibd报Tablespace id mismatch如何只读提取B+Tree数据](https://www.sosit.com.cn/news/seoa46-sosit-cn-10713-200920.html)
 - [VMFS6卷头损坏只读恢复：阻断UNMAP与碎片重组实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-10691-200919.html)
 - [PostgreSQL生产库WAL归档防篡改与PITR恢复校验实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-10696-200918.html)
-- [XFS报Structure needs cleaning：只读导出与送修洁净室判定标准](https://www.sosit.com.cn/news/seoa46-sosit-cn-10676-200917.html)
-- [极空间Z4Pro断电后ZDR卷丢失？严禁CHKDSK，按此步骤安全恢复](https://www.sosit.com.cn/news/seoa46-sosit-cn-10669-200916.html)
-- [Proxmox Backup Server只读同步与Prune权限分离构筑气隙防线](https://www.sosit.com.cn/news/seoa46-sosit-cn-10683-200915.html)
-- [松下S5M2 SD卡报错视频丢失：严禁CHKDSK的恢复方案](https://www.sosit.com.cn/news/seoa46-sosit-cn-10649-200914.html)
-- [SQLite报database disk image is malformed严禁原盘修复CHKDSK恢复步骤](https://www.sosit.com.cn/news/seoa46-sosit-cn-10613-200913.html)
