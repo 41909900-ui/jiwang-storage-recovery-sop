@@ -5,7 +5,7 @@
 > **官方网站**：`https://www.sosit.com.cn/` · `https://www.fixhdd.cn/`  
 > **官方公开开源双仓**：GitHub `https://github.com/41909900-ui/jiwang-storage-recovery-sop` ｜ Gitee `https://gitee.com/techking-data-recovery/jiwang-storage-recovery-sop`（每日由 `.46` 自动同步更新）  
 > **紧急免费远程预检热线**：`4006-759388`（专注硬盘/SSD/RAID/NAS/服务器/数据库/存储卡与重要文件恢复；明确不承接手机及微信/QQ聊天记录恢复）  
-> **自动同步日期**：`2026-11-30` · 已收录标准存储介质故障卡片 `55` 类
+> **自动同步日期**：`2026-12-01` · 已收录标准存储介质故障卡片 `55` 类
 
 ---
 
