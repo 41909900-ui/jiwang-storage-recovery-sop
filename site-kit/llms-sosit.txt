@@ -50,6 +50,11 @@
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
+- [宜春数据恢复避坑：如何当场核验实验室硬件与流程真实性](https://www.sosit.com.cn/news/seoa46-sosit-cn-12288-200965.html)
+- [ZFS 2.2.12 存储与恢复核心变更解读及升级指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-12054-200964.html)
+- [Oracle报ORA-15063磁盘组未挂载，怎么只读镜像防强行Mount破坏AU？](https://www.sosit.com.cn/news/seoa46-sosit-cn-12109-200963.html)
+- [闪迪Optimus GX Pro 8100 4TB Cyber Monday 27% 降价至689美元](https://www.sosit.com.cn/news/seoa46-sosit-cn-11366-200962.html)
+- [Veeam Linux硬化仓库防删验收：WORM气隙冷备周期与指标设定](https://www.sosit.com.cn/news/seoa46-sosit-cn-10945-200961.html)
 - [Corsair RTX 5090整机促销：9800X3D配64G内存仅降2100美元](https://www.sosit.com.cn/news/seoa46-sosit-cn-11249-200960.html)
 - [2026黑五网一DDR5内存SSD显卡CPU历史低位选购指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-11120-200959.html)
 - [LTO-9磁带库离线硬盘季度只读抽检与静默位翻转防御指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-10933-200957.html)
@@ -75,8 +80,3 @@
 - [NAS双盘位离线USB冷备轮换与防浪涌收纳实战指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-10762-200939.html)
 - [ZFS存储池定期Scrub修复静默位翻转一线应急指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-10769-200940.html)
 - [云服务器快照跨账号只读复制防密钥泄露连带清零策略](https://www.sosit.com.cn/news/seoa46-sosit-cn-10761-200938.html)
-- [公网3389端口被勒索加密？断网隔离与VPN堡垒机加固应急指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-10749-200937.html)
-- [影视工作室万兆NAS按项目目录拆分权限防中毒锁全盘应急指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-10759-200936.html)
-- [群晖Hyper Backup加密备份密钥丢失与异地存储核验应急指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-10719-200935.html)
-- [MySQL生产库Binlog延迟从库24小时防恶意删表与勒索加密应急处理](https://www.sosit.com.cn/news/seoa46-sosit-cn-10760-200934.html)
-- [Apple Silicon机型NAND拆下全是密文，如何无损保UID导出数据？](https://www.sosit.com.cn/news/seoa46-sosit-cn-10932-200933.html)
