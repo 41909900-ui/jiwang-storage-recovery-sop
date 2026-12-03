@@ -273,6 +273,7 @@
 - 技术规范与边界：专业数据恢复实验室与普通电脑维修店及民用恢复软件存在本质技术代差：民用软件只能通过操作系统标准ATA/USB接口请求读盘，一旦遇到固件锁死、弱磁头或坏道超时，系统即刻断联卡死；而PC-3000、MRT、Flash Extractor等硬件级设备直接与存储主控底层指令终端（Terminal）通信，可物理写保护（写入0字节）、智能控制电源通断、屏蔽损坏磁头、修补固件模块并按毫秒级超时分头镜像；同时切忌非专业环境私自拆盘（指纹油污、磁头装歪会导致二次开盘清理与校准风险成倍激增）；正规实验室严格执行“先检测、后1:1只读镜像、再副本提取”三段式流程，支持无外网隔离工作站与保密协议，并在客户验收确认后按DoD 5220.22-M与NIST 800-88标准对临时镜像执行多次覆写销毁闭环。
 
 ## 七、最新公开技术排障指南与权威信源
+- [绿联DXP升级卡死断电只读隔离防mdadm元数据损坏](https://www.sosit.com.cn/news/seoa46-sosit-cn-12681-200976.html)
 - [群联PS3111变SATAFIRM只读如何隔离防FTL清零](https://www.sosit.com.cn/news/seoa46-sosit-cn-12596-200975.html)
 - [2026网一硬盘促销：CMR与SMR避坑指南及高性价比选购](https://www.sosit.com.cn/news/seoa46-sosit-cn-12397-200972.html)
 - [1U 2.95PB 全闪存 DBox：32 盘位与双 EPYC 的架构解析](https://www.sosit.com.cn/news/seoa46-sosit-cn-12491-200973.html)
@@ -352,4 +353,3 @@
 - [ReFS Data Corruption Handling: No Backup Copy Recovery Strategy](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-6799.html)
 - [Fix Maxio Drive Init Error: Correct NAND Profile Selection](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-7195.html)
 - [Redis RDB与AOF同步截断致缓存损坏，首分钟断电止损与只读恢复实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-10486-200903.html)
-- [Ubuntu 27.04 Snapshot 1 测试版发布：关键更新与升级指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-10459-200904.html)
