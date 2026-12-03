@@ -51,6 +51,8 @@
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
+- [加拿大Mounties突袭无辜住户：北韩笔记本挖矿农场案解析](https://www.sosit.com.cn/news/seoa46-sosit-cn-13023-200978.html)
+- [苏州MacBook Air M3主板漏电：防Apple Configurator误点恢复指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-12800-200977.html)
 - [绿联DXP升级卡死断电只读隔离防mdadm元数据损坏](https://www.sosit.com.cn/news/seoa46-sosit-cn-12681-200976.html)
 - [群联PS3111变SATAFIRM只读如何隔离防FTL清零](https://www.sosit.com.cn/news/seoa46-sosit-cn-12596-200975.html)
 - [2026网一硬盘促销：CMR与SMR避坑指南及高性价比选购](https://www.sosit.com.cn/news/seoa46-sosit-cn-12397-200972.html)
@@ -79,5 +81,3 @@
 - [服务器共享文件被追加异常后缀？断网隔离与数据库紧急抢救指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-11645-200953.html)
 - [TCG Opal 2.0 SSD锁定后数据保护边界与权限隔离策略](https://www.sosit.com.cn/news/seoa46-sosit-cn-10809-200952.html)
 - [群晖DS1621+多盘掉线报parent transid failed只读隔离防重建](https://www.sosit.com.cn/news/seoa46-sosit-cn-11591-200951.html)
-- [西数My Passport换板后口令丢失，如何提取盘尾密钥恢复数据](https://www.sosit.com.cn/news/seoa46-sosit-cn-11383-200950.html)
-- [Linux服务器挖矿擦除后冻结块设备与季度恢复演练核心指标](https://www.sosit.com.cn/news/seoa46-sosit-cn-10798-200949.html)
