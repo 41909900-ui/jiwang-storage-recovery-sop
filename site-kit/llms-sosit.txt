@@ -51,6 +51,10 @@
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
+- [戴尔157PB全闪存机架：AI数据湖高密度存储方案解析](https://www.sosit.com.cn/news/seoa46-sosit-cn-13293-200996.html)
+- [HexOS Buddy备份实测：加密恢复与VM部署是否值得付费？](https://www.sosit.com.cn/news/seoa46-sosit-cn-13295-200995.html)
+- [AMD Adrenalin 26.12.1 修复老显卡闲置时 SSD 高速写入问题](https://www.sosit.com.cn/news/seoa46-sosit-cn-13294-200994.html)
+- [三星500层3D-NAND明年量产：容量性能全面超越400层竞品](https://www.sosit.com.cn/news/seoa46-sosit-cn-13290-200993.html)
 - [2027年SSD价格下跌：中国云厂商需求缩减成主因](https://www.sosit.com.cn/news/seoa46-sosit-cn-13292-200992.html)
 - [用友金蝶财务服务器为何严禁浏览器上网及邮件附件？](https://www.sosit.com.cn/news/seoa46-sosit-cn-13270-200991.html)
 - [Nasuni架构升级：原生对象存储如何突破边缘性能瓶颈](https://www.sosit.com.cn/news/seoa46-sosit-cn-13291-200990.html)
@@ -77,7 +81,3 @@
 - [2026网络星期一SSD优惠精选：AI算力挤压下的存储选购指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-12396-200971.html)
 - [2026年Q3 NAND闪存五大厂营收暴涨25%，铠侠重返前三背后的涨价逻辑](https://www.sosit.com.cn/news/seoa46-sosit-cn-12258-200970.html)
 - [Veeam v13.2新增VCF自动化与OpenStack保护，Clean Room测试上线](https://www.sosit.com.cn/news/seoa46-sosit-cn-11908-200969.html)
-- [三星2月发布500层+1.5Tb NAND：存储技术新突破与行业影响](https://www.sosit.com.cn/news/seoa46-sosit-cn-11385-200966.html)
-- [KAIST MemLLM：SSD内置LLM注意力机制，端侧RAG提速4倍](https://www.sosit.com.cn/news/seoa46-sosit-cn-11445-200968.html)
-- [Crucial E100 2TB SSD 黑五促销：入门级PCIe 4.0性价比之选](https://www.sosit.com.cn/news/seoa46-sosit-cn-11439-200967.html)
-- [Migrating Linux RAID5 to Windows NAS: Backup and Reformat Necessity](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-8031.html)
