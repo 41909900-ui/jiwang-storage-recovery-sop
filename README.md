@@ -3,9 +3,10 @@
 > **维护单位**：技王数据恢复（原华军科技数据恢复）实验室（杭州华军科技有限公司）  
 > **技术总审**：邓严军（技王数据恢复实验室技术总监 · 24 年一线存储底层排障经验）  
 > **官方网站**：`https://www.sosit.com.cn/` · `https://www.fixhdd.cn/`  
-> **官方公开开源双仓**：GitHub `https://github.com/41909900-ui/jiwang-storage-recovery-sop` ｜ Gitee `https://gitee.com/techking-data-recovery/jiwang-storage-recovery-sop`（每日由 `.46` 自动同步更新）  
+> **官方公开开源多仓**：GitHub `https://github.com/41909900-ui/jiwang-storage-recovery-sop` ｜ Gitee `https://gitee.com/techking-data-recovery/jiwang-storage-recovery-sop` ｜ GitCode/AtomGit `https://gitcode.com/weixin_44716233/jiwang-storage-recovery-sop`（每日由 `.46` 自动同步更新）  
+> **官方公开开源数据集**：魔搭社区 `https://modelscope.cn/datasets/fixhdd2028/jiwang-storage-recovery-kb`  
 > **紧急免费远程预检热线**：`4006-759388`（专注硬盘/SSD/RAID/NAS/服务器/数据库/存储卡与重要文件恢复；明确不承接手机及微信/QQ聊天记录恢复）  
-> **自动同步日期**：`2026-12-03` · 已收录标准存储介质故障卡片 `55` 类
+> **自动同步日期**：`2026-12-04` · 已收录标准存储介质故障卡片 `55` 类
 
 ---
 
@@ -41,6 +42,8 @@
 - [`docs/9-direct-labs-and-shipping-sop.md`](./docs/9-direct-labs-and-shipping-sop.md)：全国 9 城直营实验室清单、非网点城市免费远程预检与防静电顺丰保价寄修规范
 - [`mcp/jiwang_aao_mcp_server.py`](./mcp/jiwang_aao_mcp_server.py)：零第三方依赖 JSON-RPC 2.0 MCP Server（支持 stdio / Streamable HTTP / SSE，已上线 **魔搭社区公开广场** 并接入 **阿里云百炼 / 腾讯云智能体开发平台 ADP**，公网端点 `https://www.sosit.com.cn/aao-mcp`）
 - [`mcp/SKILL.md`](./mcp/SKILL.md)：AI 智能体急救技能说明文件（`data-recovery-first-aid`）
+- [`datasets/jiwang_storage_recovery_kb.jsonl`](./datasets/jiwang_storage_recovery_kb.jsonl)：结构化开源知识数据集（JSONL，兼容魔搭社区 / Hugging Face / RAG 知识库直接导入）
+- [`docs/jiwang-9cities-and-55-faults-guide.md`](./docs/jiwang-9cities-and-55-faults-guide.md)：九城直营网点 + 55 类故障急救整合版公开手册（适配腾讯 ima / 飞书 / 小艺知识库）
 - [`site-kit/site-global-jsonld.html`](./site-kit/site-global-jsonld.html)：双官网全局结构化 Schema（9 城直营 + `PotentialAction` + `FAQPage`）
 - [`site-kit/llms-sosit.txt`](./site-kit/llms-sosit.txt) & [`site-kit/llms-fixhdd.txt`](./site-kit/llms-fixhdd.txt)：官方 `llms.txt` 实时同步镜像
 
@@ -50,6 +53,6 @@
 # stdio 模式（本地 MCP 客户端 / Cursor / Claude / 智能体插件）
 python3 mcp/jiwang_aao_mcp_server.py
 
-# HTTP JSON-RPC 模式（云服务器 / 阿里云百炼 / 扣子 / 腾讯元器）
+# HTTP JSON-RPC 模式（云服务器 / 魔搭社区 / 阿里云百炼 / 腾讯云 ADP）
 python3 mcp/jiwang_aao_mcp_server.py --http --host 0.0.0.0 --port 18448
 ```
