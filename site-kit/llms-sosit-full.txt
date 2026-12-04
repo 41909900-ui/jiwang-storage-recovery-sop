@@ -273,6 +273,8 @@
 - 技术规范与边界：专业数据恢复实验室与普通电脑维修店及民用恢复软件存在本质技术代差：民用软件只能通过操作系统标准ATA/USB接口请求读盘，一旦遇到固件锁死、弱磁头或坏道超时，系统即刻断联卡死；而PC-3000、MRT、Flash Extractor等硬件级设备直接与存储主控底层指令终端（Terminal）通信，可物理写保护（写入0字节）、智能控制电源通断、屏蔽损坏磁头、修补固件模块并按毫秒级超时分头镜像；同时切忌非专业环境私自拆盘（指纹油污、磁头装歪会导致二次开盘清理与校准风险成倍激增）；正规实验室严格执行“先检测、后1:1只读镜像、再副本提取”三段式流程，支持无外网隔离工作站与保密协议，并在客户验收确认后按DoD 5220.22-M与NIST 800-88标准对临时镜像执行多次覆写销毁闭环。
 
 ## 七、最新公开技术排障指南与权威信源
+- [2027年SSD价格下跌：中国云厂商需求缩减成主因](https://www.sosit.com.cn/news/seoa46-sosit-cn-13292-200992.html)
+- [用友金蝶财务服务器为何严禁浏览器上网及邮件附件？](https://www.sosit.com.cn/news/seoa46-sosit-cn-13270-200991.html)
 - [Nasuni架构升级：原生对象存储如何突破边缘性能瓶颈](https://www.sosit.com.cn/news/seoa46-sosit-cn-13291-200990.html)
 - [NetApp财报解读：AI需求如何驱动全闪存与混合架构营收双增](https://www.sosit.com.cn/news/seoa46-sosit-cn-13289-200989.html)
 - [Oracle RMAN备份NFS只读挂载防勒索与源端中毒应急处理](https://www.sosit.com.cn/news/seoa46-sosit-cn-13269-200988.html)
@@ -351,5 +353,3 @@
 - [群晖EXT4卷误删文件如何只读镜像防覆盖抢救数据](https://www.sosit.com.cn/news/seoa46-sosit-cn-10802-200923.html)
 - [黑群晖换引导后数据盘报错？软件自救与硬件提取的分界线](https://www.sosit.com.cn/news/seoa46-sosit-cn-10737-200922.html)
 - [TCG Opal 2.0硬件加密SSD离线窃取防护与PBA认证机制解析](https://www.sosit.com.cn/news/seoa46-sosit-cn-10710-200921.html)
-- [MySQL .ibd报Tablespace id mismatch如何只读提取B+Tree数据](https://www.sosit.com.cn/news/seoa46-sosit-cn-10713-200920.html)
-- [VMFS6卷头损坏只读恢复：阻断UNMAP与碎片重组实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-10691-200919.html)

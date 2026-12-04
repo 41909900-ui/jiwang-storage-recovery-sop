@@ -51,6 +51,8 @@
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
+- [2027年SSD价格下跌：中国云厂商需求缩减成主因](https://www.sosit.com.cn/news/seoa46-sosit-cn-13292-200992.html)
+- [用友金蝶财务服务器为何严禁浏览器上网及邮件附件？](https://www.sosit.com.cn/news/seoa46-sosit-cn-13270-200991.html)
 - [Nasuni架构升级：原生对象存储如何突破边缘性能瓶颈](https://www.sosit.com.cn/news/seoa46-sosit-cn-13291-200990.html)
 - [NetApp财报解读：AI需求如何驱动全闪存与混合架构营收双增](https://www.sosit.com.cn/news/seoa46-sosit-cn-13289-200989.html)
 - [Oracle RMAN备份NFS只读挂载防勒索与源端中毒应急处理](https://www.sosit.com.cn/news/seoa46-sosit-cn-13269-200988.html)
@@ -79,5 +81,3 @@
 - [KAIST MemLLM：SSD内置LLM注意力机制，端侧RAG提速4倍](https://www.sosit.com.cn/news/seoa46-sosit-cn-11445-200968.html)
 - [Crucial E100 2TB SSD 黑五促销：入门级PCIe 4.0性价比之选](https://www.sosit.com.cn/news/seoa46-sosit-cn-11439-200967.html)
 - [Migrating Linux RAID5 to Windows NAS: Backup and Reformat Necessity](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-8031.html)
-- [Why is my Storage Spaces Direct Virtual Disk Detached with Healthy Disks?](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-8021.html)
-- [宜春数据恢复避坑：如何当场核验实验室硬件与流程真实性](https://www.sosit.com.cn/news/seoa46-sosit-cn-12288-200965.html)
