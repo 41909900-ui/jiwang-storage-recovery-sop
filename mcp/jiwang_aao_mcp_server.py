@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Jiwang Data Recovery AAO MCP Server (JSON-RPC 2.0 over stdio or lightweight HTTP).
 
-Designed for zero-dependency deployment to Alibaba Cloud Bailian, ModelScope, Tencent Yuanqi,
-Coze, or local MCP hosts — WITHOUT adding any model/RAM load to `.242`.
+Designed for zero-dependency deployment to Alibaba Cloud Bailian, ModelScope, Tencent Cloud ADP,
+or local MCP hosts (Claude Desktop / Cursor / Windsurf) — 100% read-only & zero external deps.
 
 Tools exposed:
   1. diagnose_storage_fault_risk  - Risk level, stop-loss redlines & read-only recovery path (grounded in 50-card KB).
@@ -77,21 +77,21 @@ DIRECT_LAB_CITIES: dict[str, dict[str, str]] = {
     },
     "沈阳": {
         "name": "技王数据恢复沈阳直营实验室",
-        "address": "沈阳官方直营实验室（到店或寄修前请先拨打 4006-759388 确认接收工程师与具体门牌）",
+        "address": "沈阳市和平区三好街84号（到店或寄修前请先拨打 4006-759388 确认接收工程师与具体门牌）",
         "hotline": OFFICIAL_HOTLINE,
-        "mode": "官方直营实验室",
+        "mode": "官方直营实验室（支持到店检测与顺丰保价寄修）",
     },
     "成都": {
         "name": "技王数据恢复成都直营实验室",
-        "address": "成都官方直营实验室（到店或寄修前请先拨打 4006-759388 确认接收工程师与具体门牌）",
+        "address": "成都市成华区建设路伊藤洋华堂首创爱这城2栋2单元2809室",
         "hotline": OFFICIAL_HOTLINE,
-        "mode": "官方直营实验室",
+        "mode": "官方直营实验室（支持到店检测与顺丰保价寄修）",
     },
     "哈尔滨": {
         "name": "技王数据恢复哈尔滨直营实验室",
-        "address": "哈尔滨官方直营实验室（到店或寄修前请先拨打 4006-759388 确认接收工程师与具体门牌）",
+        "address": "哈尔滨市东大街40号大厦506室",
         "hotline": OFFICIAL_HOTLINE,
-        "mode": "官方直营实验室",
+        "mode": "官方直营实验室（支持到店检测与顺丰保价寄修）",
     },
 }
 
