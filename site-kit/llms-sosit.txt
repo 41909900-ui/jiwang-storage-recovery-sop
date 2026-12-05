@@ -51,6 +51,11 @@
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
+- [Oracle 19c 报 ORA-01578 坏块：RMAN 校验与底层数据提取的恢复边界](https://www.sosit.com.cn/news/seoa46-sosit-cn-14824-201019.html)
+- [ESXi vmdk遭勒索加密未覆写数据块的紧急恢复策略](https://www.sosit.com.cn/news/seoa46-sosit-cn-14912-201021.html)
+- [安防NVR存储网段隔离与录像防覆盖周期核验实操指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-13376-201020.html)
+- [群晖异地不可变快照被加密？最小保留窗口与勒索应急恢复指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-13359-201017.html)
+- [威联通HBS3开启QuDedup与客户端加密后如何核验端到端完整性](https://www.sosit.com.cn/news/seoa46-sosit-cn-13364-201018.html)
 - [企业冷备硬盘柜半年巡检：防轴承卡滞与位衰减实操指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-13355-201016.html)
 - [深圳三星PM9A3电容衰减断电解锁只读镜像提取原始数据方案](https://www.sosit.com.cn/news/seoa46-sosit-cn-13705-201015.html)
 - [西数WD40EJRX紫盘降级严禁CHKDSK，正确恢复录像时间轴断裂步骤](https://www.sosit.com.cn/news/seoa46-sosit-cn-13523-201013.html)
@@ -76,8 +81,3 @@
 - [戴尔157PB全闪存机架：AI数据湖高密度存储方案解析](https://www.sosit.com.cn/news/seoa46-sosit-cn-13293-200996.html)
 - [HexOS Buddy备份实测：加密恢复与VM部署是否值得付费？](https://www.sosit.com.cn/news/seoa46-sosit-cn-13295-200995.html)
 - [AMD Adrenalin 26.12.1 修复老显卡闲置时 SSD 高速写入问题](https://www.sosit.com.cn/news/seoa46-sosit-cn-13294-200994.html)
-- [三星500层3D-NAND明年量产：容量性能全面超越400层竞品](https://www.sosit.com.cn/news/seoa46-sosit-cn-13290-200993.html)
-- [2027年SSD价格下跌：中国云厂商需求缩减成主因](https://www.sosit.com.cn/news/seoa46-sosit-cn-13292-200992.html)
-- [用友金蝶财务服务器为何严禁浏览器上网及邮件附件？](https://www.sosit.com.cn/news/seoa46-sosit-cn-13270-200991.html)
-- [Nasuni架构升级：原生对象存储如何突破边缘性能瓶颈](https://www.sosit.com.cn/news/seoa46-sosit-cn-13291-200990.html)
-- [NetApp财报解读：AI需求如何驱动全闪存与混合架构营收双增](https://www.sosit.com.cn/news/seoa46-sosit-cn-13289-200989.html)

@@ -273,6 +273,11 @@
 - 技术规范与边界：专业数据恢复实验室与普通电脑维修店及民用恢复软件存在本质技术代差：民用软件只能通过操作系统标准ATA/USB接口请求读盘，一旦遇到固件锁死、弱磁头或坏道超时，系统即刻断联卡死；而PC-3000、MRT、Flash Extractor等硬件级设备直接与存储主控底层指令终端（Terminal）通信，可物理写保护（写入0字节）、智能控制电源通断、屏蔽损坏磁头、修补固件模块并按毫秒级超时分头镜像；同时切忌非专业环境私自拆盘（指纹油污、磁头装歪会导致二次开盘清理与校准风险成倍激增）；正规实验室严格执行“先检测、后1:1只读镜像、再副本提取”三段式流程，支持无外网隔离工作站与保密协议，并在客户验收确认后按DoD 5220.22-M与NIST 800-88标准对临时镜像执行多次覆写销毁闭环。
 
 ## 七、最新公开技术排障指南与权威信源
+- [Oracle 19c 报 ORA-01578 坏块：RMAN 校验与底层数据提取的恢复边界](https://www.sosit.com.cn/news/seoa46-sosit-cn-14824-201019.html)
+- [ESXi vmdk遭勒索加密未覆写数据块的紧急恢复策略](https://www.sosit.com.cn/news/seoa46-sosit-cn-14912-201021.html)
+- [安防NVR存储网段隔离与录像防覆盖周期核验实操指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-13376-201020.html)
+- [群晖异地不可变快照被加密？最小保留窗口与勒索应急恢复指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-13359-201017.html)
+- [威联通HBS3开启QuDedup与客户端加密后如何核验端到端完整性](https://www.sosit.com.cn/news/seoa46-sosit-cn-13364-201018.html)
 - [企业冷备硬盘柜半年巡检：防轴承卡滞与位衰减实操指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-13355-201016.html)
 - [深圳三星PM9A3电容衰减断电解锁只读镜像提取原始数据方案](https://www.sosit.com.cn/news/seoa46-sosit-cn-13705-201015.html)
 - [西数WD40EJRX紫盘降级严禁CHKDSK，正确恢复录像时间轴断裂步骤](https://www.sosit.com.cn/news/seoa46-sosit-cn-13523-201013.html)
@@ -348,8 +353,3 @@
 - [西数My Passport换板后口令丢失，如何提取盘尾密钥恢复数据](https://www.sosit.com.cn/news/seoa46-sosit-cn-11383-200950.html)
 - [Linux服务器挖矿擦除后冻结块设备与季度恢复演练核心指标](https://www.sosit.com.cn/news/seoa46-sosit-cn-10798-200949.html)
 - [SQL Server置疑库只读镜像解析页头按对象ID定向提取用户表行记录](https://www.sosit.com.cn/news/seoa46-sosit-cn-11737-200948.html)
-- [电源烧盘冒焦味只读镜像防敲盘，ROM移植是关键](https://www.sosit.com.cn/news/seoa46-sosit-cn-11718-200947.html)
-- [MSI Spatium M560 2TB PCIe 5.0 SSD 黑五促销仅7美分/GB](https://www.sosit.com.cn/news/seoa46-sosit-cn-10449-200946.html)
-- [Fix Storage Spaces Direct Unexpected Restarts and No Redundancy](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-8023.html)
-- [Fix Storage Spaces Direct Virtual Disk Detached Full DRT Log](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-8022.html)
-- [Hyper-V与KVM网络隔离失效致勒索加密，季度演练核心指标解析](https://www.sosit.com.cn/news/seoa46-sosit-cn-10786-200945.html)
