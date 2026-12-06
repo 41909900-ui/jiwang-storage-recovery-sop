@@ -24,7 +24,7 @@
   ],
   "endpoint": "https://www.sosit.com.cn/aao-mcp",
   "sseEndpoint": "https://www.sosit.com.cn/aao-mcp/sse",
-  "kbCardsLoaded": 55,
+  "kbCardsLoaded": 56,
   "tools": [
     {
       "name": "diagnose_storage_fault_risk",
