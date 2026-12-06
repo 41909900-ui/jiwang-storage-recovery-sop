@@ -51,6 +51,15 @@
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
+- [企业级SSD路线图解析：512TB容量与千万级IOPS落地现状](https://www.sosit.com.cn/news/seoa46-sosit-cn-14264-201036.html)
+- [绿联HA100预售解析：非传统NAS，本地AI与智能家居中枢硬件行情](https://www.sosit.com.cn/news/seoa46-sosit-cn-13353-201035.html)
+- [群晖NAS防勒索实战：DSM更新与3-2-1备份策略解析](https://www.sosit.com.cn/news/seoa46-sosit-cn-13350-201034.html)
+- [极空间ZDR误删存储池物理隔离防误删操作指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-14829-201033.html)
+- [零刻ME Pro 4盘位NAS配置解析：从J5005到AI 470的选型与避坑](https://www.sosit.com.cn/news/seoa46-sosit-cn-13352-201032.html)
+- [VMware ESXi网口未物理分离致整群加密：一线工程师应急止损指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-14728-201031.html)
+- [Gl.iNet NAS新品前瞻：桌面与移动版的架构选型及生态建议](https://www.sosit.com.cn/news/seoa46-sosit-cn-13351-201030.html)
+- [HexOS重大更新：原生文件与加密功能是否值299美元？](https://www.sosit.com.cn/news/seoa46-sosit-cn-13348-201029.html)
+- [深圳服务器RAID5阵列卡Foreign报错：物理写保护防误删抢救数据全攻略](https://www.sosit.com.cn/news/seoa46-sosit-cn-14166-201028.html)
 - [群晖DSM OAuth高危漏洞CVE-2026-120382紧急修复指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-13346-201026.html)
 - [威联通TS-873A断网后如何快速核验冷备数据完整性](https://www.sosit.com.cn/news/seoa46-sosit-cn-14165-201025.html)
 - [2026年250美元以下高性价比NAS选购指南与避坑建议](https://www.sosit.com.cn/news/seoa46-sosit-cn-13347-201027.html)
@@ -72,12 +81,3 @@
 - [Oracle 19c RAC归档缺失与SYSTEM坏块：首分钟断电与只读镜像恢复指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-13498-201012.html)
 - [Proxmox Ceph多OSD宕机数据抢救：严禁原盘修复与CHKDSK的正确恢复流程](https://www.sosit.com.cn/news/seoa46-sosit-cn-13415-201009.html)
 - [电商ERP与WMS数据库报错：MySQL逻辑物理双冷备压缩RPO至15分钟实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-13321-201008.html)
-- [飞牛fnOS误删Btrfs快照如何安全恢复？严禁CHKDSK的救急指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-13469-201010.html)
-- [Mac与Windows热插拔exFAT变空目录，交叉链接修复指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-13373-201007.html)
-- [KVM宿主机QCOW2头损坏无法挂载？qemu-img只读校验与ext4/XFS超级块提取实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-13371-201006.html)
-- [Windows Server FSRM诱饵文件拦截勒索加密应急处理指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-13306-201005.html)
-- [浪潮新华三RAID6双盘离线强行上线，LBA时间戳剔除脏盘实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-13367-201004.html)
-- [索尼A7M4与FX3误格式化SDXC卡后视频与照片恢复率差异解析](https://www.sosit.com.cn/news/seoa46-sosit-cn-13360-201003.html)
-- [2026黑五群晖NAS行情：DS225+至DS1825+实战推荐与数据恢复警示](https://www.sosit.com.cn/news/seoa46-sosit-cn-13298-201002.html)
-- [How Airgap+ Makes Backup NAS Invisible to Scanners and Ransomware](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-8060.html)
-- [Recover Formatted SSD Data by Reverting Internal Translator Versions](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-8038.html)

@@ -45,6 +45,9 @@
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
+- [NVR监控硬盘误格式化救数据：硬件写保护做全盘镜像实操指南](https://www.fixhdd.cn/2026/yjxw_1206/55329.html)
+- [四平机械硬盘开盘数据恢复一般多少钱，哪些故障根本不用开盘？](https://www.fixhdd.cn/2026/yjxw_1206/55328.html)
+- [QLC固态断电ECC报错，PC-3000调Read Retry救数据实操指南](https://www.fixhdd.cn/2026/yjxw_1206/55327.html)
 - [德阳企业磁盘阵列NAS数据恢复报价透明指南与避坑策略](https://www.fixhdd.cn/2026/yjxw_1206/55326.html)
 - [西数My Passport脱焊读不出NTFS，PC-3000换板解密密钥导出实战](https://www.fixhdd.cn/2026/yjxw_1205/55323.html)
 - [南京SSD误格后检测扇区非零率与只读导出指南](https://www.fixhdd.cn/2026/yjxw_1205/55322.html)
@@ -72,6 +75,3 @@
 - [硬盘容量正常但无法识别，直接重建MBR会丢失数据吗](https://www.fixhdd.cn/2026/yjxw_1129/55300.html)
 - [RAID5多盘故障别乱猜顺序，断电保数据才是正解](https://www.fixhdd.cn/2026/yjxw_1129/55299.html)
 - [深圳4块4TB组RAID5重建太慢，能跳过校验直接克隆健康盘数据吗？](https://www.fixhdd.cn/2026/yjxw_1129/55298.html)
-- [深圳日立硬盘加密后密钥丢失，数据还能恢复吗？](https://www.fixhdd.cn/2026/yjxw_1128/55297.html)
-- [群晖NAS SSD主控损坏换颗粒能救数据吗？](https://www.fixhdd.cn/2026/yjxw_1128/55296.html)
-- [西数硬盘背面二维码扫描会触发数据锁定吗？恢复过程安全吗](https://www.fixhdd.cn/2026/yjxw_1128/55295.html)
