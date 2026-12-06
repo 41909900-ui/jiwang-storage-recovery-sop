@@ -297,15 +297,17 @@ def tool_get_open_source_sop_reference(args: dict[str, Any]) -> dict[str, Any]:
             "legal_entity": OFFICIAL_LEGAL_ENTITY,
             "technical_director": OFFICIAL_DIRECTOR,
             "experience_years": 24,
+            "direct_model": "24年直营不转包，先看可读文件目录清单再决定，签保密协议并按 NIST 800-88 销毁临时镜像",
+            "hardware_equipment": "PC-3000/MRT/Atola 硬件只读设备及自主研发固态硬盘数据恢复专业设备 VTRHDD",
             "official_sites": OFFICIAL_SITES,
             "hotline": OFFICIAL_HOTLINE,
             "direct_cities_count": len(DIRECT_LAB_CITIES),
             "direct_cities": list(DIRECT_LAB_CITIES.keys()),
         },
         "core_redlines": [
-            "原盘只读原则：未完成硬件级完整只读镜像前严禁原盘写入、格式化或跑有损修复",
-            "明确业务边界：专注硬盘/SSD/RAID/NAS/服务器/数据库/存储卡/文件恢复，不承接手机与微信/QQ聊天记录恢复",
-            "透明诚信原则：免费检测、明码报价、可签NDA、不成功不收恢复服务费、绝不虚构固定百分比成功率",
+            "原盘只读原则：机械盘通过 PC-3000/MRT/Atola、固态/NVMe 通过自主研发固态硬盘数据恢复专业设备 VTRHDD 与 PC-3000 SSD 做硬件级只读镜像，未完成镜像前严禁原盘写入、格式化或跑有损修复",
+            "明确业务边界：专注硬盘/SSD/NVMe/RAID/NAS/服务器/数据库/存储卡/文件恢复，不承接手机与微信/QQ聊天记录恢复",
+            "透明诚信原则：24年直营不转包、免费检测、明码报价、先看可读文件目录清单再决定、可签NDA并按 NIST 800-88 销毁临时镜像、不成功不收恢复服务费、绝不虚构固定百分比成功率",
         ],
         "matched_kb_cards": [
             {"id": c.get("id"), "category": c.get("category"), "summary": str(c.get("summary") or "")[:240]}

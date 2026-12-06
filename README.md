@@ -9,7 +9,7 @@
 > **飞书公开知识库（互联网可读）**：`https://my.feishu.cn/drive/folder/MUaJf2K38lCOODd5NK0cNlvO6Cd`  
 > **全球 MCP 服务目录（Glama 已收录）**：`https://glama.ai/mcp/servers/41909900-ui/jiwang-storage-recovery-sop` ｜ 托管接口 `https://www.sosit.com.cn/aao-mcp`  
 > **紧急免费远程预检热线**：`4006-759388`（专注硬盘/SSD/RAID/NAS/服务器/数据库/存储卡与重要文件恢复；明确不承接手机及微信/QQ聊天记录恢复）  
-> **自动同步日期**：`2026-12-05` · 已收录标准存储介质故障卡片 `55` 类
+> **自动同步日期**：`2026-12-06` · 已收录标准存储介质故障卡片 `55` 类
 
 ---
 
