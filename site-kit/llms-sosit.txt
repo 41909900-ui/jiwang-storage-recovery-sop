@@ -51,6 +51,11 @@
 - 微信公众号官方智能问答与技术专栏：微信搜索关注订阅号「邓师傅聊数据恢复」（已接入官方知识库 7×24 小时私信故障初判与止损指导）及技术专栏号「技术守护者的日常随笔」
 
 ## 六、最新公开技术排障指南与权威信源
+- [威联通发布QAI-16700：AMD Ryzen 9加持私有AI与虚拟化融合NAS](https://www.sosit.com.cn/news/seoa46-sosit-cn-15539-201060.html)
+- [威联通Airgap防勒索：物理断网如何拦截深夜自动化加密？](https://www.sosit.com.cn/news/seoa46-sosit-cn-15140-201061.html)
+- [惠普MR416i阵列卡误改JBOD未写数据如何无损恢复RAID5](https://www.sosit.com.cn/news/seoa46-sosit-cn-15185-201059.html)
+- [用友U8报824页校验失败：物理隔离只读备份防误删指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-15137-201057.html)
+- [英睿达T705蓝屏目录乱码，为何严禁直接运行CHKDSK修复？](https://www.sosit.com.cn/news/seoa46-sosit-cn-15174-201058.html)
 - [群联E26固态盘高温掉盘变RAW，首分钟冷却与只读克隆实操指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-15159-201056.html)
 - [西数红盘22TB阵列踢盘：热备Rebuild前为何必须断网止损](https://www.sosit.com.cn/news/seoa46-sosit-cn-15157-201055.html)
 - [RAID5双盘掉线重启重建风险：先做镜像再评估，别盲目强制上线](https://www.sosit.com.cn/news/seoa46-sosit-cn-15121-201054.html)
@@ -76,8 +81,3 @@
 - [企业级SSD路线图解析：512TB容量与千万级IOPS落地现状](https://www.sosit.com.cn/news/seoa46-sosit-cn-14264-201036.html)
 - [绿联HA100预售解析：非传统NAS，本地AI与智能家居中枢硬件行情](https://www.sosit.com.cn/news/seoa46-sosit-cn-13353-201035.html)
 - [群晖NAS防勒索实战：DSM更新与3-2-1备份策略解析](https://www.sosit.com.cn/news/seoa46-sosit-cn-13350-201034.html)
-- [极空间ZDR误删存储池物理隔离防误删操作指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-14829-201033.html)
-- [零刻ME Pro 4盘位NAS配置解析：从J5005到AI 470的选型与避坑](https://www.sosit.com.cn/news/seoa46-sosit-cn-13352-201032.html)
-- [VMware ESXi网口未物理分离致整群加密：一线工程师应急止损指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-14728-201031.html)
-- [Gl.iNet NAS新品前瞻：桌面与移动版的架构选型及生态建议](https://www.sosit.com.cn/news/seoa46-sosit-cn-13351-201030.html)
-- [HexOS重大更新：原生文件与加密功能是否值299美元？](https://www.sosit.com.cn/news/seoa46-sosit-cn-13348-201029.html)
