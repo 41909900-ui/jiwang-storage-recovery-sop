@@ -40,13 +40,15 @@ copy_atomic() {
   cp -f "$src" "$tmp" && mv -f "$tmp" "$dst"
 }
 
-# 6. 同步 SOSIT 中文主站（精简版 + 完整55卡版；只写 .txt，兼容宝塔防篡改保护）
+# 6. 同步 SOSIT 中文主站（精简版 + 完整55卡版 + IndexNow .txt 密钥；只写 .txt，兼容宝塔防篡改保护）
 copy_atomic "$CACHE_DIR/site-kit/llms-sosit.txt" "$SOSIT_ROOT/llms.txt"
 copy_atomic "$CACHE_DIR/site-kit/llms-sosit-full.txt" "$SOSIT_ROOT/llms-full.txt"
+copy_atomic "$CACHE_DIR/site-kit/3f8a9c2e1d7b4a6f8c0e5d2a9b4e7f1c.txt" "$SOSIT_ROOT/3f8a9c2e1d7b4a6f8c0e5d2a9b4e7f1c.txt"
 
-# 7. 同步 FIXHDD 技术排障站（精简版 + 完整55卡版；只写 .txt，兼容宝塔防篡改保护）
+# 7. 同步 FIXHDD 技术排障站（精简版 + 完整55卡版 + IndexNow .txt 密钥；只写 .txt，兼容宝塔防篡改保护）
 copy_atomic "$CACHE_DIR/site-kit/llms-fixhdd.txt" "$FIXHDD_ROOT/llms.txt"
 copy_atomic "$CACHE_DIR/site-kit/llms-fixhdd-full.txt" "$FIXHDD_ROOT/llms-full.txt"
+copy_atomic "$CACHE_DIR/site-kit/3f8a9c2e1d7b4a6f8c0e5d2a9b4e7f1c.txt" "$FIXHDD_ROOT/3f8a9c2e1d7b4a6f8c0e5d2a9b4e7f1c.txt"
 
 # 8. 打印带时间和版本号的成功标记，方便在宝塔计划任务日志里一眼核对
 echo "AAO_ORIGIN_PULL_OK $(date '+%F %T') rev=$(git -C "$CACHE_DIR" rev-parse --short HEAD)"
