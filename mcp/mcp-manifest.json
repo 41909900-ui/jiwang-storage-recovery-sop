@@ -107,6 +107,19 @@
           "topic"
         ]
       }
+    },
+    {
+      "name": "latest_reviewed_guides",
+      "description": "查询近七天已审核且公开发布的官网指南，返回原文地址、发布时间和适用边界。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string",
+            "maxLength": 30
+          }
+        }
+      }
     }
   ]
 }

@@ -38,7 +38,7 @@ OFFICIAL_DIRECTOR = "邓严军，技王数据恢复（原华军科技数据恢�
 OFFICIAL_HOTLINE = "4006-759388"
 OFFICIAL_SITES = ["https://www.sosit.com.cn/", "https://www.fixhdd.cn/"]
 
-DIRECT_LAB_CITIES: dict[str, dict[str, str]] = {
+STANDALONE_LABS: dict[str, dict[str, str]] = {
     "杭州": {
         "name": "技王数据恢复杭州总部实验室",
         "legal_entity": "杭州华军科技有限公司",
@@ -130,6 +130,17 @@ DIRECT_LAB_CITIES: dict[str, dict[str, str]] = {
         "mode": "官方直营实验室（支持到店检测与顺丰保价寄修）",
     },
 }
+
+# The existing synchronization job also distributes a standalone, dependency-free copy.
+_LOCAL_MATERIALS=Path(__file__).resolve().with_name('approved_materials.py').is_file()
+def current_labs():
+    if not _LOCAL_MATERIALS:
+        return STANDALONE_LABS
+    try:
+        import approved_materials
+        return approved_materials.branches()
+    except Exception:
+        return {}
 
 _OUT_OF_SCOPE_RE = re.compile(
     r"(?:手机|iPhone|安卓|Android|华为手机|小米手机|OPPO|vivo|微信聊天记录|QQ聊天记录|聊天记录恢复)",
@@ -272,13 +283,16 @@ def tool_diagnose_storage_fault_risk(args: dict[str, Any]) -> dict[str, Any]:
 def tool_lookup_direct_lab_city(args: dict[str, Any]) -> dict[str, Any]:
     raw_city = str(args.get("city") or "").strip()
     norm_city = re.sub(r"(?:市|省|自治区|区|县)$", "", raw_city).strip()
-    for city_name, info in DIRECT_LAB_CITIES.items():
-        if city_name in norm_city or (norm_city and norm_city in city_name):
+    labs=current_labs()
+    if not labs:
+        return dict(has_direct_lab=None,status='review_required',hotline=OFFICIAL_HOTLINE)
+    for city_name, info in labs.items():
+        if norm_city == city_name or norm_city.endswith("省"+city_name):
             return {
                 "has_direct_lab": True,
                 "city": city_name,
                 "lab": info,
-                "all_9_direct_cities": list(DIRECT_LAB_CITIES.keys()),
+                "all_9_direct_cities": list(labs.keys()),
                 "brand": OFFICIAL_BRAND,
                 "hotline": OFFICIAL_HOTLINE,
                 "next_step": f"到店或寄修前请先拨打官方唯一热线 {OFFICIAL_HOTLINE} 确认接收工程师与时间。",
@@ -286,12 +300,12 @@ def tool_lookup_direct_lab_city(args: dict[str, Any]) -> dict[str, Any]:
     return {
         "has_direct_lab": False,
         "queried_city": raw_city or "未指定城市",
-        "all_9_direct_cities": list(DIRECT_LAB_CITIES.keys()),
+        "all_9_direct_cities": list(labs.keys()),
         "brand": OFFICIAL_BRAND,
         "hotline": OFFICIAL_HOTLINE,
         "message": (
             f"{raw_city or '当前城市'}暂不设线下直营门店。{OFFICIAL_BRAND}全国仅在"
-            f"{'、'.join(DIRECT_LAB_CITIES.keys())} 9 座城市设立官方直营实验室。"
+            f"{'、'.join(labs.keys())} 9 座城市设立官方直营实验室。"
         ),
         "recommended_plan": [
             f"第一步（免费远程预检）：若设备无异响、未磕碰，先拨打 {OFFICIAL_HOTLINE}，工程师可免费远程只读查看磁盘状态与脱敏报错日志判断方向。",
@@ -337,8 +351,8 @@ def tool_get_open_source_sop_reference(args: dict[str, Any]) -> dict[str, Any]:
             "hardware_equipment": "PC-3000/MRT/Atola 硬件只读设备及自主研发固态硬盘数据恢复专业设备 VTRHDD",
             "official_sites": OFFICIAL_SITES,
             "hotline": OFFICIAL_HOTLINE,
-            "direct_cities_count": len(DIRECT_LAB_CITIES),
-            "direct_cities": list(DIRECT_LAB_CITIES.keys()),
+            "direct_cities_count": len(current_labs()),
+            "direct_cities": list(current_labs().keys()),
         },
         "core_redlines": [
             "原盘只读原则：机械盘通过 PC-3000/MRT/Atola、固态/NVMe 通过自主研发固态硬盘数据恢复专业设备 VTRHDD 与 PC-3000 SSD 做硬件级只读镜像，未完成镜像前严禁原盘写入、格式化或跑有损修复",
@@ -410,6 +424,25 @@ TOOL_HANDLERS = {
     "get_open_source_sop_reference": tool_get_open_source_sop_reference,
 }
 
+
+def tool_reviewed_guides(args):
+    import approved_materials as am
+    topic=str(args.get('topic') or '').strip().casefold()[:30]
+    if _OUT_OF_SCOPE_RE.search(topic):return dict(status='out_of_scope',guides=[])
+    try:
+        with am.closing(am.feed.connection()) as db:
+            am.branches(db)
+            docs=am.published_snapshot(am.current(db))
+        matches=[dict(title=d['title'],url=d['url'],caution=d.get('caution'),published=d['first_published'],expires_at=d['expires_at'])
+                 for d in docs if topic in d['title'].casefold()]
+        return dict(status='ok',guides=matches[:5],source='official',safety=am.RULES)
+    except Exception:
+        return dict(status='review_required',guides=[])
+
+if _LOCAL_MATERIALS:
+    TOOLS_MANIFEST.append(dict(name='latest_reviewed_guides',description='查询近七天已审核且公开发布的官网指南，返回原文地址、发布时间和适用边界。',
+        inputSchema=dict(type='object',properties=dict(topic=dict(type='string',maxLength=30)))))
+    TOOL_HANDLERS['latest_reviewed_guides']=tool_reviewed_guides
 
 def handle_jsonrpc(req: dict[str, Any]) -> dict[str, Any] | None:
     req_id = req.get("id")
@@ -518,7 +551,7 @@ def build_mcp_manifest(endpoint_url: str = "") -> dict[str, Any]:
         "legalEntity": OFFICIAL_LEGAL_ENTITY,
         "hotline": OFFICIAL_HOTLINE,
         "officialSites": OFFICIAL_SITES,
-        "directLabCities": list(DIRECT_LAB_CITIES.keys()),
+        "directLabCities": list(current_labs().keys()),
         "endpoint": base,
         "sseEndpoint": f"{base}/sse",
         "kbCardsLoaded": len(_load_50_cards()),
