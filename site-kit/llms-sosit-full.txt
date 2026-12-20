@@ -278,6 +278,14 @@
 - 技术规范与边界：NVMe与移动固态硬盘常见两类截然不同的固件级异常：一类如三星980 PRO/990 PRO报0E媒体错误进入只读保护态（此时容量通常仍正常显示，可优先整盘只读镜像导出）；另一类如联芸MAP1202/MAP1602（如致态TiPlus7100）或西数/宏碁/闪迪移动固态突发掉盘、BIOS不识别或显示0MB/无介质，可能与供电异常、主控进入BootROM安全态、FTL闪存映射表加载失败或NAND颗粒物理故障有关（具体根因须检测确认，不可一概否定硬件或颗粒损坏）。无论哪种情况，严禁反复通电重启、严禁点击初始化/格式化、严禁使用橡皮擦拭M.2金手指防静电击穿与擦掉微型贴片电容，更严禁自行刷固件或跑量产开卡工具低格清零；专业防静电实验室通过支持PCIe NVMe通道与温控散热的硬件只读平台（如VTRHDD或PC-3000 Portable III/PRO NVMe平台，不走JTAG/UART）实测主控与颗粒状态，且须诚实交代边界：如联芸MAP1602搭配高密度3D TLC颗粒的底层安全模式与工程Loader支持高度受限于具体固件版本与兼容清单，仅在兼容且颗粒未严重崩塌时可尝试只读镜像或映射提取。
 
 ## 七、最新公开技术排障指南与权威信源
+- [SQL Server附加MDF报5172或824错误，只读克隆抢救指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-30416-201485.html)
+- [Safe RAW Partition Data Recovery via Read-Only Cloning and MFTMirr Reconstruction](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-30390.html)
+- [Why Power Off NAS Immediately After Upgrade Failure or Disk Error](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-30399.html)
+- [Mac板载固态卡死BSY状态，怎么通过强制读取LBA0只读导出数据？](https://www.sosit.com.cn/news/seoa46-sosit-cn-30371-201484.html)
+- [威联通NAS主管理服务器宕机怎么切换备用节点？](https://www.sosit.com.cn/news/seoa46-sosit-cn-30338-201483.html)
+- [威联通NAS备份任务完成没做恢复测试怎么验证？](https://www.sosit.com.cn/news/seoa46-sosit-cn-30337-201481.html)
+- [威联通NAS备份密钥丢失后如何安全验证异地备份可恢复性](https://www.sosit.com.cn/news/seoa46-sosit-cn-30336-201482.html)
+- [Veeam v13.2 发布迁移工具，支持自主将 Windows 服务器迁移至软件设备](https://www.sosit.com.cn/news/seoa46-sosit-cn-29932-201478.html)
 - [北京机械硬盘拖拽照片掉盘报CRC错误，如何断网防篡改并安全抢救数据？](https://www.sosit.com.cn/news/seoa46-sosit-cn-29677-201476.html)
 - [Acronis cPanel备份插件1.9.3.1039修复高危提权漏洞](https://www.sosit.com.cn/news/seoa46-sosit-cn-30192-201475.html)
 - [Acronis cPanel 插件修复两个高危漏洞，Linux 服务器面临在野利用风险](https://www.sosit.com.cn/news/seoa46-sosit-cn-30108-201477.html)
@@ -306,6 +314,7 @@
 - [闪迪Ultra 3D 1TB乱码：Photoshop源文件图层只读修复指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-29349-201448.html)
 - [群晖FS2422接海康V3000 LUKS2加密Oracle库离线冷备恢复实战](https://www.sosit.com.cn/news/seoa46-sosit-cn-29409-201450.html)
 - [群晖FS2500接海康ES3000 Oracle表空间置疑离线只读镜像方案](https://www.sosit.com.cn/news/seoa46-sosit-cn-29350-201445.html)
+- [Safely Image Failed Dell PowerScale F710 SSD for Ceph Recovery](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-29267.html)
 - [雷克沙P50灯不亮HIS库置疑离线只读镜像实操指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-29433-201443.html)
 - [群晖RS423+接海康V3000：MySQL Binlog因TCG Opal锁定只读的应急处理](https://www.sosit.com.cn/news/seoa46-sosit-cn-29362-201444.html)
   - 原文提醒　如果显示“警告”或“坏道”，请立即断电，不要反复通电尝试，直接联系专业数据恢复机构进行只读镜像提取。
