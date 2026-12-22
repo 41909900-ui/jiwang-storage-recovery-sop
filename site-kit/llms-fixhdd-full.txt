@@ -271,6 +271,17 @@
 - 技术规范与边界：NVMe与移动固态硬盘常见两类截然不同的固件级异常：一类如三星980 PRO/990 PRO报0E媒体错误进入只读保护态（此时容量通常仍正常显示，可优先整盘只读镜像导出）；另一类如联芸MAP1202/MAP1602（如致态TiPlus7100）或西数/宏碁/闪迪移动固态突发掉盘、BIOS不识别或显示0MB/无介质，可能与供电异常、主控进入BootROM安全态、FTL闪存映射表加载失败或NAND颗粒物理故障有关（具体根因须检测确认，不可一概否定硬件或颗粒损坏）。无论哪种情况，严禁反复通电重启、严禁点击初始化/格式化、严禁使用橡皮擦拭M.2金手指防静电击穿与擦掉微型贴片电容，更严禁自行刷固件或跑量产开卡工具低格清零；专业防静电实验室通过支持PCIe NVMe通道与温控散热的硬件只读平台（如VTRHDD或PC-3000 Portable III/PRO NVMe平台，不走JTAG/UART）实测主控与颗粒状态，且须诚实交代边界：如联芸MAP1602搭配高密度3D TLC颗粒的底层安全模式与工程Loader支持高度受限于具体固件版本与兼容清单，仅在兼容且颗粒未严重崩塌时可尝试只读镜像或映射提取。
 
 ## 七、最新公开技术排障指南与权威信源
+- [杭州QNAP TS-h1065eU停电后多盘掉线共享目录失联抢救方案](https://www.fixhdd.cn/2026/yjxw_1222/55532.html)
+- [企业NAS E1.S固态缓存掉盘变0MB安全恢复指南](https://www.fixhdd.cn/2026/yjxw_1222/55531.html)
+- [威联通NAS误格式化变RAW，共享目录丢失如何安全抢救](https://www.fixhdd.cn/2026/yjxw_1222/55530.html)
+- [上海QNAP NAS分层存储断电后容量层数据失联怎么抢救](https://www.fixhdd.cn/2026/yjxw_1222/55529.html)
+- [杭州QNAP NAS FileTiers热点数据调回性能层失败排查与止损](https://www.fixhdd.cn/2026/yjxw_1222/55528.html)
+- [威联通TS-h1465U双电源NAS断电硬盘灯全红怎么抢救数据](https://www.fixhdd.cn/2026/yjxw_1222/55527.html)
+- [上海联芸主控固态误格式化变0MB，电脑识别不到怎么抢救数据？](https://www.fixhdd.cn/2026/yjxw_1222/55526.html)
+- [杭州威联通NAS断电后存储池只读共享目录失联数据抢救指南](https://www.fixhdd.cn/2026/yjxw_1222/55524.html)
+- [深圳威联通NAS断电后缓存数据丢失，怎么恢复未写入硬盘的文件？](https://www.fixhdd.cn/2026/yjxw_1222/55525.html)
+- [Lexar DM918 固态固件损坏变 BUSY，怎么上传服务固件恢复？](https://www.fixhdd.cn/2026/yjxw_1222/55523.html)
+- [北京群联SATA固态误格式化后变BUSY且无盘符怎么恢复？](https://www.fixhdd.cn/2026/yjxw_1222/55522.html)
 - [台式机硬盘换电路板后不识别，ROM芯片未移植的排查与止损](https://www.fixhdd.cn/2026/yjxw_1222/55520.html)
 - [机械硬盘摔后通电不转？立即断电静置，专业开盘止损指南](https://www.fixhdd.cn/2026/yjxw_1222/55521.html)
 - [Transcend ESD310C误格式化灯亮无盘符，如何安全抢救数据？](https://www.fixhdd.cn/2026/yjxw_1221/55519.html)
