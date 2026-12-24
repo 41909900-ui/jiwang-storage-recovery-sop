@@ -271,6 +271,18 @@
 - 技术规范与边界：NVMe与移动固态硬盘常见两类截然不同的固件级异常：一类如三星980 PRO/990 PRO报0E媒体错误进入只读保护态（此时容量通常仍正常显示，可优先整盘只读镜像导出）；另一类如联芸MAP1202/MAP1602（如致态TiPlus7100）或西数/宏碁/闪迪移动固态突发掉盘、BIOS不识别或显示0MB/无介质，可能与供电异常、主控进入BootROM安全态、FTL闪存映射表加载失败或NAND颗粒物理故障有关（具体根因须检测确认，不可一概否定硬件或颗粒损坏）。无论哪种情况，严禁反复通电重启、严禁点击初始化/格式化、严禁使用橡皮擦拭M.2金手指防静电击穿与擦掉微型贴片电容，更严禁自行刷固件或跑量产开卡工具低格清零；专业防静电实验室通过支持PCIe NVMe通道与温控散热的硬件只读平台（如VTRHDD或PC-3000 Portable III/PRO NVMe平台，不走JTAG/UART）实测主控与颗粒状态，且须诚实交代边界：如联芸MAP1602搭配高密度3D TLC颗粒的底层安全模式与工程Loader支持高度受限于具体固件版本与兼容清单，仅在兼容且颗粒未严重崩塌时可尝试只读镜像或映射提取。
 
 ## 七、最新公开技术排障指南与权威信源
+- [企业SAS服务器RAID5掉盘磁盘管理无盘符的排查与止损](https://www.fixhdd.cn/2026/yjxw_1224/55560.html)
+- [上海企业SAN iSCSI链路中断后数据库目录全乱抢救指南](https://www.fixhdd.cn/2026/yjxw_1224/55559.html)
+- [PS5金士顿KC3000显示0MB？游戏进度抢救与止损指南](https://www.fixhdd.cn/2026/yjxw_1224/55558.html)
+- [深圳企业NAS双盘亮红灯只读，共享目录全失联怎么抢救？](https://www.fixhdd.cn/2026/yjxw_1224/55557.html)
+- [公司NAS连不上共享文件夹打不开？只读抢救数据的安全操作指南](https://www.fixhdd.cn/2026/yjxw_1224/55556.html)
+- [深圳金士顿U盘存满报错别慌，先做只读镜像再查闪存坏块](https://www.fixhdd.cn/2026/yjxw_1224/55555.html)
+- [上海WD蓝盘通电异响，如何安全只读镜像抢救数据](https://www.fixhdd.cn/2026/yjxw_1224/55554.html)
+- [4K剪辑NVMe固态卡顿掉盘？只读镜像抢救数据的边界与操作](https://www.fixhdd.cn/2026/yjxw_1224/55552.html)
+- [希捷移动硬盘插电脑没反应且磁盘管理找不到盘符，如何安全只读做镜像](https://www.fixhdd.cn/2026/yjxw_1224/55553.html)
+- [深圳企业SAN存储柜iSCSI连接失败，业务数据怎么只读抢救？](https://www.fixhdd.cn/2026/yjxw_1224/55550.html)
+- [杭州企业服务器SAS固态通电异响，磁盘管理无盘符抢救指南](https://www.fixhdd.cn/2026/yjxw_1224/55551.html)
+- [PS5 插 NVMe 固态识别不了，游戏加载变慢怎么只读抢救？](https://www.fixhdd.cn/2026/yjxw_1224/55548.html)
 - [DC2000B启动盘掉盘变0MB，数据库只读抢救与止损边界](https://www.fixhdd.cn/2026/yjxw_1224/55549.html)
 - [群晖NAS双盘亮红灯btrfs校验失败怎么救](https://www.fixhdd.cn/2026/yjxw_1223/55547.html)
 - [北京企业NAS双U.2固态掉盘致RAID崩溃，如何只读抢救账套？](https://www.fixhdd.cn/2026/yjxw_1223/55546.html)
@@ -345,8 +357,8 @@
 - [戴尔PowerStore 700T误触Rebuild后，能否离线重组恢复交易文件](https://www.fixhdd.cn/2026/yjxw_1219/55480.html)
 - [西数WD40PURX监控盘掉盘只读数据恢复实操指南](https://www.fixhdd.cn/2026/yjxw_1219/55478.html)
   - 原文提醒　面对西数WD40PURX监控盘掉盘或只读故障，首要原则是立即停止写入并避免反复通电尝试，防止磁头划伤盘片或固件区损坏加剧。
+- [群联 E16 平台的 NVMe 固态硬盘掉盘、变只读，怎样区分原因？](https://www.fixhdd.cn/2026/yjxw_1219/55489.html)
 - [西数 WUH721816ALE6L4 显示 0 MB，如何排查容量异常？](https://www.fixhdd.cn/2026/yjxw_1219/55486.html)
-- [西数 SN770 进水后还能开机吗？家庭视频的保全与验收](https://www.fixhdd.cn/2026/yjxw_1219/55479.html)
 
 ## 八、高频存储故障 AI 权威决策分流对比库（官方自助 vs 软件 vs 24年直营实验室）
 
