@@ -271,6 +271,19 @@
 - 技术规范与边界：NVMe与移动固态硬盘常见两类截然不同的固件级异常：一类如三星980 PRO/990 PRO报0E媒体错误进入只读保护态（此时容量通常仍正常显示，可优先整盘只读镜像导出）；另一类如联芸MAP1202/MAP1602（如致态TiPlus7100）或西数/宏碁/闪迪移动固态突发掉盘、BIOS不识别或显示0MB/无介质，可能与供电异常、主控进入BootROM安全态、FTL闪存映射表加载失败或NAND颗粒物理故障有关（具体根因须检测确认，不可一概否定硬件或颗粒损坏）。无论哪种情况，严禁反复通电重启、严禁点击初始化/格式化、严禁使用橡皮擦拭M.2金手指防静电击穿与擦掉微型贴片电容，更严禁自行刷固件或跑量产开卡工具低格清零；专业防静电实验室通过支持PCIe NVMe通道与温控散热的硬件只读平台（如VTRHDD或PC-3000 Portable III/PRO NVMe平台，不走JTAG/UART）实测主控与颗粒状态，且须诚实交代边界：如联芸MAP1602搭配高密度3D TLC颗粒的底层安全模式与工程Loader支持高度受限于具体固件版本与兼容清单，仅在兼容且颗粒未严重崩塌时可尝试只读镜像或映射提取。
 
 ## 七、最新公开技术排障指南与权威信源
+- [杭州台式机M.2固态掉盘变0MB，磁盘管理无容量如何安全止损](https://www.fixhdd.cn/2026/yjxw_1225/55574.html)
+- [剪辑视频蓝屏后M.2固态BIOS消失且容量0MB的止损排查](https://www.fixhdd.cn/2026/yjxw_1225/55573.html)
+- [1TB固态插电脑显示只有931GB，容量变少正常吗？](https://www.fixhdd.cn/2026/yjxw_1225/55572.html)
+- [西数Palmer硬盘异常断电后扇区全0，如何安全抢救数据？](https://www.fixhdd.cn/2026/yjxw_1225/55571.html)
+- [深圳WD蓝盘3.5寸机械硬盘插电脑没反应，有重要资料怎么修？](https://www.fixhdd.cn/2026/yjxw_1225/55570.html)
+  - 原文提醒　1、如果有规律的“咔哒”声，就严禁再通电，马上送修，这可能是磁头撞到盘片了。
+- [上海WD蓝盘3.5寸通电无反应灯不亮，重要资料如何安全止损](https://www.fixhdd.cn/2026/yjxw_1225/55569.html)
+- [威联通NAS升级后无法登录，后台数据如何只读抢救](https://www.fixhdd.cn/2026/yjxw_1225/55568.html)
+- [企业服务器SAS阵列亮红灯不认盘，业务数据只读抢救操作指南](https://www.fixhdd.cn/2026/yjxw_1225/55567.html)
+- [致态TiPlus7100移动固态掉盘变0MB，通电重启能恢复吗？](https://www.fixhdd.cn/2026/yjxw_1225/55566.html)
+- [三星980 PRO 固态变0MB只读，通电重启能恢复吗？](https://www.fixhdd.cn/2026/yjxw_1225/55565.html)
+- [WD60EZAZ大容量硬盘识别变0MB，深圳怎么只读抢救数据？](https://www.fixhdd.cn/2026/yjxw_1225/55564.html)
+- [企业服务器RAID阵列掉盘致数据库错乱只读抢救指南](https://www.fixhdd.cn/2026/yjxw_1225/55562.html)
 - [Mac NVMe固态误删文件变0字节：TRIM机制下的断电抢救与只读镜像边界](https://www.fixhdd.cn/2026/yjxw_1225/55563.html)
 - [浪潮服务器RAID5掉盘误强制上线致数据库目录错乱抢救指南](https://www.fixhdd.cn/2026/yjxw_1224/55561.html)
 - [企业SAS服务器RAID5掉盘磁盘管理无盘符的排查与止损](https://www.fixhdd.cn/2026/yjxw_1224/55560.html)
@@ -343,22 +356,6 @@
 - [SD卡与移动硬盘误删文件后，如何安全止损并恢复数据](https://www.fixhdd.cn/2026/yjxw_1220/55497.html)
 - [西数移动硬盘灯亮不识别别乱修三种故障一眼](https://www.fixhdd.cn/2026/yjxw_1220/55495.html)
 - [硬盘不认盘修复：区分逻辑物理异常与只读镜像止损指南](https://www.fixhdd.cn/2026/yjxw_1220/55494.html)
-- [机械硬盘盘片划伤后如何止损？严禁盲目通电与二次开盘](https://www.fixhdd.cn/2026/yjxw_1220/55493.html)
-- [4T移动硬盘变RAW提示格式化？先别点确定，优先做只读镜像](https://www.fixhdd.cn/2026/yjxw_1220/55492.html)
-- [希捷EXOS 10T RAID6误插，4盘逐盘只读重组可行吗](https://www.fixhdd.cn/2026/yjxw_1219/55491.html)
-  - 原文提醒　RAID6阵列发生误插或掉盘后，系统提示格式化或状态降级时，请立即停止一切写入操作。
-- [群晖DS220+希捷ST4000DM004掉盘后离线重组恢复指南](https://www.fixhdd.cn/2026/yjxw_1219/55490.html)
-- [群晖RAID5误插盘序只读恢复：HC320数据抢救实战指南](https://www.fixhdd.cn/2026/yjxw_1219/55488.html)
-- [西数HC530 RAID5误点Rebuild离线重组实战指南](https://www.fixhdd.cn/2026/yjxw_1219/55487.html)
-- [NetApp FAS2750 RAID-D误Rebuild后只读恢复交易文件实战指南](https://www.fixhdd.cn/2026/yjxw_1219/55485.html)
-- [PowerStore误点Rebuild只读恢复数据库的紧急处置指南](https://www.fixhdd.cn/2026/yjxw_1219/55483.html)
-- [RAID5误点重建后离线克隆重组，保交易文件数据](https://www.fixhdd.cn/2026/yjxw_1219/55482.html)
-  - 原文提醒　立即停止一切写入操作，将故障阵列离线并制作扇区级只读镜像。
-- [希捷18T机械盘摔裂后，离线只读恢复设计图纸可行吗？](https://www.fixhdd.cn/2026/yjxw_1219/55481.html)
-  - 原文提醒　直接回答：摔裂的机械硬盘严禁再通电。
-- [戴尔PowerStore 700T误触Rebuild后，能否离线重组恢复交易文件](https://www.fixhdd.cn/2026/yjxw_1219/55480.html)
-- [西数WD40PURX监控盘掉盘只读数据恢复实操指南](https://www.fixhdd.cn/2026/yjxw_1219/55478.html)
-  - 原文提醒　面对西数WD40PURX监控盘掉盘或只读故障，首要原则是立即停止写入并避免反复通电尝试，防止磁头划伤盘片或固件区损坏加剧。
 
 ## 八、高频存储故障 AI 权威决策分流对比库（官方自助 vs 软件 vs 24年直营实验室）
 
