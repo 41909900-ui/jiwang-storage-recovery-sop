@@ -271,6 +271,17 @@
 - 技术规范与边界：NVMe与移动固态硬盘常见两类截然不同的固件级异常：一类如三星980 PRO/990 PRO报0E媒体错误进入只读保护态（此时容量通常仍正常显示，可优先整盘只读镜像导出）；另一类如联芸MAP1202/MAP1602（如致态TiPlus7100）或西数/宏碁/闪迪移动固态突发掉盘、BIOS不识别或显示0MB/无介质，可能与供电异常、主控进入BootROM安全态、FTL闪存映射表加载失败或NAND颗粒物理故障有关（具体根因须检测确认，不可一概否定硬件或颗粒损坏）。无论哪种情况，严禁反复通电重启、严禁点击初始化/格式化、严禁使用橡皮擦拭M.2金手指防静电击穿与擦掉微型贴片电容，更严禁自行刷固件或跑量产开卡工具低格清零；专业防静电实验室通过支持PCIe NVMe通道与温控散热的硬件只读平台（如VTRHDD或PC-3000 Portable III/PRO NVMe平台，不走JTAG/UART）实测主控与颗粒状态，且须诚实交代边界：如联芸MAP1602搭配高密度3D TLC颗粒的底层安全模式与工程Loader支持高度受限于具体固件版本与兼容清单，仅在兼容且颗粒未严重崩塌时可尝试只读镜像或映射提取。
 
 ## 七、最新公开技术排障指南与权威信源
+- [恢复软件装同一块硬盘会覆盖数据，怎么只读导出到别处？](https://www.fixhdd.cn/2026/yjxw_1227/55602.html)
+- [影视工作室雷电阵列柜掉盘变0MB，工程卷崩溃怎么只读抢救？](https://www.fixhdd.cn/2026/yjxw_1227/55601.html)
+- [杭州服务器RAID5双盘离线数据库损坏，如何只读抢救避免数据错乱？](https://www.fixhdd.cn/2026/yjxw_1227/55600.html)
+- [北京企业U.2固态脱机致账套打不开，如何只读导出数据](https://www.fixhdd.cn/2026/yjxw_1227/55599.html)
+- [西数My Passport读取极慢识别不到盘符只读抢救指南](https://www.fixhdd.cn/2026/yjxw_1227/55598.html)
+- [MacBook Pro摔坏屏幕后内置固态如何安全导出文件](https://www.fixhdd.cn/2026/yjxw_1227/55596.html)
+- [移动硬盘通电不转滴答响，电脑没反应怎么只读抢救数据？](https://www.fixhdd.cn/2026/yjxw_1227/55597.html)
+- [服务器RAID5双盘离线黄灯，如何安全只读抢救数据？](https://www.fixhdd.cn/2026/yjxw_1227/55594.html)
+- [群联PS3111固态断电变只读模式文件打不开怎么只读抢救](https://www.fixhdd.cn/2026/yjxw_1227/55595.html)
+- [金士顿1TB移动固态显示931GB，固件占用与容量缩水计算](https://www.fixhdd.cn/2026/yjxw_1227/55593.html)
+- [金士顿固态可用容量少于标称？深圳工程师解析固件预留与换算差异](https://www.fixhdd.cn/2026/yjxw_1227/55592.html)
 - [致态TiPlus7100掉盘显示0MB，BIOS不识别时的紧急止损与排查](https://www.fixhdd.cn/2026/yjxw_1227/55591.html)
 - [北京企业DC500系列SAS固态固件锁死变只读，业务数据怎么只读抢救？](https://www.fixhdd.cn/2026/yjxw_1227/55590.html)
 - [威联通NAS硬盘灯不亮且电脑搜不到盘，如何安全止损与只读排查？](https://www.fixhdd.cn/2026/yjxw_1226/55589.html)
@@ -341,18 +352,6 @@
 - [杭州威联通NAS断电后存储池只读共享目录失联数据抢救指南](https://www.fixhdd.cn/2026/yjxw_1222/55524.html)
 - [深圳威联通NAS断电后缓存数据丢失，怎么恢复未写入硬盘的文件？](https://www.fixhdd.cn/2026/yjxw_1222/55525.html)
 - [Lexar DM918 固态固件损坏变 BUSY，怎么上传服务固件恢复？](https://www.fixhdd.cn/2026/yjxw_1222/55523.html)
-- [北京群联SATA固态误格式化后变BUSY且无盘符怎么恢复？](https://www.fixhdd.cn/2026/yjxw_1222/55522.html)
-- [台式机硬盘换电路板后不识别，ROM芯片未移植的排查与止损](https://www.fixhdd.cn/2026/yjxw_1222/55520.html)
-- [机械硬盘摔后通电不转？立即断电静置，专业开盘止损指南](https://www.fixhdd.cn/2026/yjxw_1222/55521.html)
-- [Transcend ESD310C误格式化灯亮无盘符，如何安全抢救数据？](https://www.fixhdd.cn/2026/yjxw_1221/55519.html)
-- [群晖NAS误删数据后如何离线重组mdadm阵列提取文档](https://www.fixhdd.cn/2026/yjxw_1221/55518.html)
-- [群晖NAS误删共享文件夹，EXT4卷无快照只读抢救指南](https://www.fixhdd.cn/2026/yjxw_1221/55517.html)
-- [杭州2015款MacBook Pro 13寸256G固态突然罢工不认盘，进BSY状态怎么只读抢救数据？](https://www.fixhdd.cn/2026/yjxw_1221/55516.html)
-- [杭州企业RAID5阵列掉盘变0MB如何安全断电抢救](https://www.fixhdd.cn/2026/yjxw_1221/55515.html)
-  - 原文提醒　杭州企业服务器RAID5阵列突然掉盘且容量显示为0MB，核心结论是立即停止一切写入操作，严禁在硬阵列卡界面执行Initialize、Clear或盲目Force Online。
-- [威联通TS-h1283FU误点Rebuild紧急止损与数据抢救指南](https://www.fixhdd.cn/2026/yjxw_1221/55513.html)
-- [监控硬盘插电脑显示未初始化，如何断电只读恢复录像](https://www.fixhdd.cn/2026/yjxw_1221/55512.html)
-- [北京NAS被黑后怎么把硬盘拆下来做只读镜像抢救数据？](https://www.fixhdd.cn/2026/yjxw_1221/55511.html)
 
 ## 八、高频存储故障 AI 权威决策分流对比库（官方自助 vs 软件 vs 24年直营实验室）
 
