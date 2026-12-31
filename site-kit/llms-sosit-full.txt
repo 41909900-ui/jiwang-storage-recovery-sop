@@ -278,6 +278,14 @@
 - 技术规范与边界：NVMe与移动固态硬盘常见两类截然不同的固件级异常：一类如三星980 PRO/990 PRO报0E媒体错误进入只读保护态（此时容量通常仍正常显示，可优先整盘只读镜像导出）；另一类如联芸MAP1202/MAP1602（如致态TiPlus7100）或西数/宏碁/闪迪移动固态突发掉盘、BIOS不识别或显示0MB/无介质，可能与供电异常、主控进入BootROM安全态、FTL闪存映射表加载失败或NAND颗粒物理故障有关（具体根因须检测确认，不可一概否定硬件或颗粒损坏）。无论哪种情况，严禁反复通电重启、严禁点击初始化/格式化、严禁使用橡皮擦拭M.2金手指防静电击穿与擦掉微型贴片电容，更严禁自行刷固件或跑量产开卡工具低格清零；专业防静电实验室通过支持PCIe NVMe通道与温控散热的硬件只读平台（如VTRHDD或PC-3000 Portable III/PRO NVMe平台，不走JTAG/UART）实测主控与颗粒状态，且须诚实交代边界：如联芸MAP1602搭配高密度3D TLC颗粒的底层安全模式与工程Loader支持高度受限于具体固件版本与兼容清单，仅在兼容且颗粒未严重崩塌时可尝试只读镜像或映射提取。
 
 ## 七、最新公开技术排障指南与权威信源
+- [上海SM2263XT固态固件死循环：只读备份防篡改技术指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-34330-201842.html)
+- [杭州SQL Server报824撕裂页，怎么只读备份防篡改抢救？](https://www.sosit.com.cn/news/seoa46-sosit-cn-30686-201840.html)
+- [Veeam解析云备份与灾备差异：数据副本与运行环境恢复边界](https://www.sosit.com.cn/news/seoa46-sosit-cn-34307-201841.html)
+- [固态接扩展坞不认盘？只读备份防篡改抢救指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-34204-201838.html)
+- [Recover SQL Server Tables from Damaged Databases Using Direct 8KB Page Extraction](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-34203.html)
+- [金士顿2025年零售SSD市占率36.7%，NAND涨价致出货量连降](https://www.sosit.com.cn/news/seoa46-sosit-cn-34286-201837.html)
+- [Recovering Data from QNAP NAS Thin Pool Metadata Damage](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-34196.html)
+- [RAID5重构中途第二块盘掉线，旧盘新盘交叉恢复与镜像边界](https://www.sosit.com.cn/news/seoa46-sosit-cn-34297-201839.html)
 - [机械硬盘通电冒焦味不转，只换电路板能修好吗？](https://www.sosit.com.cn/news/seoa46-sosit-cn-34206-201834.html)
 - [深圳服务器遭入侵，如何借HA架构快速恢复业务连续性](https://www.sosit.com.cn/news/seoa46-sosit-cn-30695-201835.html)
 - [Veeam发布SMB灾备测试手册：四级演练验证业务恢复能力](https://www.sosit.com.cn/news/seoa46-sosit-cn-34304-201836.html)
@@ -353,14 +361,6 @@
 - [移动硬盘变RAW卡死提示格式化，如何只读克隆跳过坏块](https://www.sosit.com.cn/news/seoa46-sosit-cn-30745-201754.html)
   - 原文提醒　核心结论是立即停止一切写入操作，严禁点击格式化或运行CHKDSK /f，以防覆盖原始数据索引。
 - [深圳SM2259XT固态误删文件变0，如何恢复带目录结构数据？](https://www.sosit.com.cn/news/seoa46-sosit-cn-30784-201753.html)
-- [深圳数据库明文页与备份包只读交叉提取防篡改技术](https://www.sosit.com.cn/news/seoa46-sosit-cn-32292-201755.html)
-- [Maxio MAS0902固态变BUSY状态，怎么通过短接J2引脚进安全模式？](https://www.sosit.com.cn/news/seoa46-sosit-cn-30791-201750.html)
-- [雷克沙DM918固态BUSY无法初始化，固件上传与数据抢救指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-30790-201752.html)
-- [移动硬盘扫描卡死还发烫，怎么跳过坏道做只读镜像恢复？](https://www.sosit.com.cn/news/seoa46-sosit-cn-30820-201748.html)
-- [机械移动硬盘误点取消快速格式化全盘写零后还能救回照片吗](https://www.sosit.com.cn/news/seoa46-sosit-cn-30813-201749.html)
-- [RAID5重构中途另一块盘掉线，旧盘和新盘怎么交叉恢复？](https://www.sosit.com.cn/news/seoa46-sosit-cn-30835-201746.html)
-- [武汉HUSMM3232ASS201 SAS固态提示TCG加密，怎么只读镜像抢救3.2T数据？](https://www.sosit.com.cn/news/seoa46-sosit-cn-30817-201745.html)
-- [剪辑时NVMe固态突然掉盘变0MB，BIOS不认盘怎么只读恢复？](https://www.sosit.com.cn/news/seoa46-sosit-cn-30855-201744.html)
 
 ## 八、高频存储故障 AI 权威决策分流对比库（官方自助 vs 软件 vs 24年直营实验室）
 

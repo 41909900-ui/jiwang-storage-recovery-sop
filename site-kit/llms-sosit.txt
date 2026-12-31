@@ -52,6 +52,14 @@
 - 哈尔滨 · 哈尔滨技王数据恢复 · 包工 · 18857148111 · verify@sosit.com.cn · 哈尔滨东大街40号大厦506室
 
 ## 六、最新公开技术排障指南与权威信源
+- [上海SM2263XT固态固件死循环：只读备份防篡改技术指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-34330-201842.html)
+- [杭州SQL Server报824撕裂页，怎么只读备份防篡改抢救？](https://www.sosit.com.cn/news/seoa46-sosit-cn-30686-201840.html)
+- [Veeam解析云备份与灾备差异：数据副本与运行环境恢复边界](https://www.sosit.com.cn/news/seoa46-sosit-cn-34307-201841.html)
+- [固态接扩展坞不认盘？只读备份防篡改抢救指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-34204-201838.html)
+- [Recover SQL Server Tables from Damaged Databases Using Direct 8KB Page Extraction](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-34203.html)
+- [金士顿2025年零售SSD市占率36.7%，NAND涨价致出货量连降](https://www.sosit.com.cn/news/seoa46-sosit-cn-34286-201837.html)
+- [Recovering Data from QNAP NAS Thin Pool Metadata Damage](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-34196.html)
+- [RAID5重构中途第二块盘掉线，旧盘新盘交叉恢复与镜像边界](https://www.sosit.com.cn/news/seoa46-sosit-cn-34297-201839.html)
 - [机械硬盘通电冒焦味不转，只换电路板能修好吗？](https://www.sosit.com.cn/news/seoa46-sosit-cn-34206-201834.html)
 - [深圳服务器遭入侵，如何借HA架构快速恢复业务连续性](https://www.sosit.com.cn/news/seoa46-sosit-cn-30695-201835.html)
 - [Veeam发布SMB灾备测试手册：四级演练验证业务恢复能力](https://www.sosit.com.cn/news/seoa46-sosit-cn-34304-201836.html)
@@ -74,11 +82,3 @@
 - [上海企业NAS被勒索加密，自动备份的虚拟机.vmdk打不开怎么恢复？](https://www.sosit.com.cn/news/seoa46-sosit-cn-31205-201817.html)
 - [杭州VMware误删vmdk无法启动，如何只读备份防篡改抢救](https://www.sosit.com.cn/news/seoa46-sosit-cn-31216-201816.html)
 - [北京企业服务器SQL数据库被改后缀，如何只读备份防篡改抢救](https://www.sosit.com.cn/news/seoa46-sosit-cn-31683-201815.html)
-- [上海移动硬盘读取极慢改SATA接口，如何只读备份防篡改？](https://www.sosit.com.cn/news/seoa46-sosit-cn-31288-201814.html)
-- [深圳数据库遭勒索异机删除，只读备份防篡改抢救指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-31334-201813.html)
-- [上海企业NAS被勒索加密，WORM只读存储如何安全恢复数据？](https://www.sosit.com.cn/news/seoa46-sosit-cn-31343-201812.html)
-- [北京SQL Server MDF损坏，如何只读备份防篡改抢救](https://www.sosit.com.cn/news/seoa46-sosit-cn-31353-201810.html)
-- [上海NAS勒索后按槽位只读镜像离线回溯Btrfs事务树](https://www.sosit.com.cn/news/seoa46-sosit-cn-31694-201809.html)
-- [北京服务器RAID5掉盘，HBS3离线备份防篡改恢复指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-31344-201811.html)
-- [上海企业QNAP NAS遭勒索，只读备份怎么验证恢复？](https://www.sosit.com.cn/news/seoa46-sosit-cn-31387-201808.html)
-- [深圳机械硬盘备份被加密，如何只读提取历史滚动备份防篡改](https://www.sosit.com.cn/news/seoa46-sosit-cn-31842-201806.html)
