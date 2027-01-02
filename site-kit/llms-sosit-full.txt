@@ -278,6 +278,17 @@
 - 技术规范与边界：NVMe与移动固态硬盘常见两类截然不同的固件级异常：一类如三星980 PRO/990 PRO报0E媒体错误进入只读保护态（此时容量通常仍正常显示，可优先整盘只读镜像导出）；另一类如联芸MAP1202/MAP1602（如致态TiPlus7100）或西数/宏碁/闪迪移动固态突发掉盘、BIOS不识别或显示0MB/无介质，可能与供电异常、主控进入BootROM安全态、FTL闪存映射表加载失败或NAND颗粒物理故障有关（具体根因须检测确认，不可一概否定硬件或颗粒损坏）。无论哪种情况，严禁反复通电重启、严禁点击初始化/格式化、严禁使用橡皮擦拭M.2金手指防静电击穿与擦掉微型贴片电容，更严禁自行刷固件或跑量产开卡工具低格清零；专业防静电实验室通过支持PCIe NVMe通道与温控散热的硬件只读平台（如VTRHDD或PC-3000 Portable III/PRO NVMe平台，不走JTAG/UART）实测主控与颗粒状态，且须诚实交代边界：如联芸MAP1602搭配高密度3D TLC颗粒的底层安全模式与工程Loader支持高度受限于具体固件版本与兼容清单，仅在兼容且颗粒未严重崩塌时可尝试只读镜像或映射提取。
 
 ## 七、最新公开技术排障指南与权威信源
+- [SQL Server报5172和824错误无法启动，怎么冷备mdf防篡改？](https://www.sosit.com.cn/news/seoa46-sosit-cn-34554-201857.html)
+- [重装误删分区变未分配，如何只读克隆抢救数据？](https://www.sosit.com.cn/news/seoa46-sosit-cn-34553-201856.html)
+- [西数叠瓦盘断电后分区清空扇区全00字节处理指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-34550-201855.html)
+- [索尼微单4K视频断电SD卡moov索引丢失只读恢复指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-34538-201854.html)
+- [群晖NAS误删共享文件夹未开快照，EXT4与Btrfs卷停机抢救区别](https://www.sosit.com.cn/news/seoa46-sosit-cn-34503-201853.html)
+- [MySQL ibdata1 损毁无法启动，怎么从 ibd 提取 SDI 重建表结构？](https://www.sosit.com.cn/news/seoa46-sosit-cn-34485-201851.html)
+- [MySQL 5.7误删表且断电后ibdata1报checksum错如何只读保全](https://www.sosit.com.cn/news/seoa46-sosit-cn-34489-201852.html)
+- [EXCERIA SATA SSD被Utility识别但数据异常，如何安全只读备份防篡改](https://www.sosit.com.cn/news/seoa46-sosit-cn-34467-201849.html)
+- [Recovering Zeroed SSD Data: Bypassing TRIM with Firmware Loaders](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-34362.html)
+- [Configuring ZFS Snapshots for Ransomware Defense on QNAP ES1686Adc](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-34360.html)
+- [EXCERIA PLUS G3移动固态设密码打不开，如何只读备份防篡改抢救数据](https://www.sosit.com.cn/news/seoa46-sosit-cn-34466-201850.html)
 - [EXCERIA PRO G2固态健康异常：只读备份防篡改数据抢救指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-34465-201848.html)
 - [2027 初 NAND 供过于求致独立 SSD 降价，数据恢复视角解析风险](https://www.sosit.com.cn/news/seoa46-sosit-cn-34431-201847.html)
 - [Safely Recovering QNAP QuTS Hero ZFS Pools After Multiple Disk Failures](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-34292.html)
@@ -348,17 +359,6 @@
 - [金胜维128G固态BSY灯常亮卡死，如何安全止损救数据](https://www.sosit.com.cn/news/seoa46-sosit-cn-30698-201776.html)
 - [群晖NAS Btrfs卷误删文件夹无快照时如何安全停机抢救](https://www.sosit.com.cn/news/seoa46-sosit-cn-33995-201775.html)
 - [群晖NAS误删文件后怎么只读镜像防覆盖，严禁装恢复工具](https://www.sosit.com.cn/news/seoa46-sosit-cn-34032-201774.html)
-- [海康威视监控硬盘显示未初始化，断电抢救历史录像技术解析](https://www.sosit.com.cn/news/seoa46-sosit-cn-34038-201772.html)
-- [RAID5换盘误点初始化后文件损坏，如何安全只读恢复数据](https://www.sosit.com.cn/news/seoa46-sosit-cn-34046-201769.html)
-- [pgbackrest 2.60.2 发布：修复归档推送与备份清单误删缺陷](https://www.sosit.com.cn/news/seoa46-sosit-cn-31655-201771.html)
-- [Verify Enterprise SSD Endurance and Latency to Prevent Server Downtime](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-33948.html)
-- [移动硬盘打开文件卡死报CRC错误，怎么停止操作抢救数据？](https://www.sosit.com.cn/news/seoa46-sosit-cn-34039-201770.html)
-- [Selecting Enterprise SSDs for Predictable Server Latency](https://www.sosit.com.cn/en/resources/seoa46-sosit-en-33949.html)
-- [上海企业Oracle误删盘头只读备份防篡改抢救指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-34076-201768.html)
-- [ZFS 2.3.10 发布：修复 dRAID 冗余与 FreeBSD ZVOL 测试稳定性](https://www.sosit.com.cn/news/seoa46-sosit-cn-33217-201767.html)
-- [MacBook Pro 2018 T2芯片进水后最小供电链路修复与数据保全](https://www.sosit.com.cn/news/seoa46-sosit-cn-34056-201766.html)
-- [RAID5误初始化后文件全坏，怎么只读恢复数据？](https://www.sosit.com.cn/news/seoa46-sosit-cn-30732-201764.html)
-- [深圳RAID5误点Initialize数据损坏，只读镜像离线重组救援指南](https://www.sosit.com.cn/news/seoa46-sosit-cn-30709-201765.html)
 
 ## 八、高频存储故障 AI 权威决策分流对比库（官方自助 vs 软件 vs 24年直营实验室）
 
